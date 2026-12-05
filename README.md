@@ -9,16 +9,22 @@
 
 <br />
 
-[![Next.js](https://img.shields.io/badge/Next.js-16-161412?style=for-the-badge&logo=next.js&logoColor=F5F1EA)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19-161412?style=for-the-badge&logo=react&logoColor=C9A67E)](https://react.dev/)
-[![Three.js](https://img.shields.io/badge/Three.js-WebGL%20GLSL-A67C52?style=for-the-badge&logo=threedotjs&logoColor=F5F1EA)](https://threejs.org/)
-[![GSAP](https://img.shields.io/badge/GSAP-3.14%20ScrollTrigger-161412?style=for-the-badge&logo=greensock&logoColor=C9A67E)](https://gsap.com/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-161412?style=for-the-badge&logo=tailwindcss&logoColor=F5F1EA)](https://tailwindcss.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-A67C52?style=for-the-badge&logo=typescript&logoColor=F5F1EA)](https://www.typescriptlang.org/)
+[[https://img.shields.io/badge/Live%20Demo-Cloudflare%20Workers-A67C52?style=for-the-badge&logo=cloudflareworkers&logoColor=F5F1EA]](https://manara-dubai.alsharabihudhaif.workers.dev/)
+
+<br />
+
+[[https://img.shields.io/badge/Next.js-16-161412?style=for-the-badge&logo=next.js&logoColor=F5F1EA]](https://nextjs.org/)
+[[https://img.shields.io/badge/React-19-161412?style=for-the-badge&logo=react&logoColor=C9A67E]](https://react.dev/)
+[[https://img.shields.io/badge/Three.js-WebGL%20GLSL-A67C52?style=for-the-badge&logo=threedotjs&logoColor=F5F1EA]](https://threejs.org/)
+[[https://img.shields.io/badge/GSAP-3.14%20ScrollTrigger-161412?style=for-the-badge&logo=greensock&logoColor=C9A67E]](https://gsap.com/)
+[[https://img.shields.io/badge/Tailwind%20CSS-v4-161412?style=for-the-badge&logo=tailwindcss&logoColor=F5F1EA]](https://tailwindcss.com/)
+[[https://img.shields.io/badge/TypeScript-5-A67C52?style=for-the-badge&logo=typescript&logoColor=F5F1EA]](https://www.typescriptlang.org/)
 
 <br />
 
 **English (Primary · LTR)** &nbsp;·&nbsp; **العربية (Secondary · RTL)** &nbsp;·&nbsp; **AED · USD · SAR · EUR**
+
+**Live Site:** [manara-dubai.alsharabihudhaif.workers.dev](https://manara-dubai.alsharabihudhaif.workers.dev/)
 
 </div>
 
@@ -38,9 +44,9 @@ Every surface, border, typography scale, and WebGL shader follows a strict **60�
 
 | Ratio | Role | Palette | Hex |
 | :---: | :--- | :--- | :--- |
-| **60%** | Dominant Canvas & Open Space | ![#F5F1EA](https://img.shields.io/badge/%20-%23F5F1EA-F5F1EA?style=flat-square) Sunlit Travertine & Alabaster | `#F5F1EA` / `#FAF8F4` |
-| **30%** | Architectural Structure & Ink | ![#161412](https://img.shields.io/badge/%20-%23161412-161412?style=flat-square) Deep Espresso & Warm Sand | `#161412` / `#E6DEC8` |
-| **10%** | Prestige Accents & 360° Focus | ![#A67C52](https://img.shields.io/badge/%20-%23A67C52-A67C52?style=flat-square) Burnished Architectural Bronze | `#A67C52` / `#C9A67E` |
+| **60%** | Dominant Canvas & Open Space | [https://img.shields.io/badge/%20-%23F5F1EA-F5F1EA?style=flat-square] Sunlit Travertine & Alabaster | `#F5F1EA` / `#FAF8F4` |
+| **30%** | Architectural Structure & Ink | [https://img.shields.io/badge/%20-%23161412-161412?style=flat-square] Deep Espresso & Warm Sand | `#161412` / `#E6DEC8` |
+| **10%** | Prestige Accents & 360° Focus | [https://img.shields.io/badge/%20-%23A67C52-A67C52?style=flat-square] Burnished Architectural Bronze | `#A67C52` / `#C9A67E` |
 
 ### Brand Mark & Typography
 - **Bespoke Vector Wordmark:** Custom redrawn SVG **`MANARA`** logo integrating Dubai's iconic **Burj Al Arab sail, helipad, and spire** directly into the first **`A`**, unified across both English and Arabic views.
@@ -138,6 +144,7 @@ app/
 | **3D & Shaders** | Three.js · `@react-three/fiber` · `@react-three/drei` · Custom GLSL |
 | **Motion & Scroll** | GSAP 3.14 (`ScrollTrigger`, `@gsap/react`) · Lenis Smooth Scroll |
 | **Icons** | `@phosphor-icons/react` (`weight="light"`) |
+| **Deployment** | Cloudflare Workers (Edge Hosting) |
 
 ---
 
@@ -145,7 +152,7 @@ app/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/HudhaifaSharabi/manara-dubai.git
+git clone [https://github.com/HudhaifaSharabi/manara-dubai.git](https://github.com/HudhaifaSharabi/manara-dubai.git)
 cd manara-dubai
 
 # 2. Install dependencies
@@ -165,13 +172,13 @@ Open [http://localhost:3000](http://localhost:3000) to experience **MANARA Dubai
 
 ---
 
-## Roadmap
+## Architecture Milestones & Planned Enhancements
 
-- [x] **Phase 1 — Brand & 60–30–10 Theme:** Custom Burj Al Arab `MANARA` vector mark, Travertine/Espresso/Bronze design tokens, EN/AR bilingual engine
-- [x] **Phase 2 — Awwwards Hero, Navbar & Footer:** 4-layer WebGL GLSL boomerang hero, floating capsule navbar + Atelier menu, living GSAP footer
-- [x] **Phase 3 — Philosophy, 360° Showcase & Portfolio:** SVG blueprint drafting, lazy Three.js 360° chamber, multi-currency switcher, favorites & compare tray
-- [x] **Phase 4 — Property Detail Crown Jewel:** Built-in 360° viewer, Dubai Mortgage & 4% DLD calculator, sticky smart WhatsApp booking card
-- [ ] **Phase 5 — Discovery & Dedicated Comparison:** `/properties` URL-driven search with interactive split Dubai map & dedicated `/compare` route
+- **Brand & 60–30–10 Theme:** Custom Burj Al Arab `MANARA` vector mark, Travertine/Espresso/Bronze design tokens, EN/AR bilingual engine
+- **Awwwards Hero, Navbar & Footer:** 4-layer WebGL GLSL boomerang hero, floating capsule navbar + Atelier menu, living GSAP footer
+- **Philosophy, 360° Showcase & Portfolio:** SVG blueprint drafting, lazy Three.js 360° chamber, multi-currency switcher, favorites & compare tray
+- **Property Detail Experience:** Built-in 360° viewer, Dubai Mortgage & 4% DLD calculator, sticky smart WhatsApp booking card
+- **Planned Enhancements:** `/properties` URL-driven search with interactive split Dubai map & dedicated `/compare` route
 
 ---
 
