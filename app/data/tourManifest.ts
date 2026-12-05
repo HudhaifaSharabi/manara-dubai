@@ -214,11 +214,11 @@ const DEFAULT_FURNITURE_ITEMS: TourFurnitureItem[] = [
 
 // Curated real alternate tile folders from /public/tiles for instant furniture/color style switching
 const ALTERNATE_STYLE_TILES = [
-  "FAC-00001/PLA-00058/HOT-00320",
+  "FAC-00005/PLA-00044/HOT-00221",
   "FAC-00004/PLA-00033/HOT-00150",
-  "FAC-00006/PLA-00049/HOT-00254",
-  "FAC-00002/PLA-00020/HOT-00082",
   "FAC-00005/PLA-00065/HOT-00360",
+  "FAC-00004/PLA-00039/HOT-00190",
+  "FAC-00005/PLA-00043/HOT-00216",
 ];
 
 const DEFAULT_ROOM_STORIES: LocalizedText[] = [
@@ -469,40 +469,40 @@ export const PROPERTY_TOURS: Record<string, PropertyTourManifest> = {
     },
   ]),
 
-  // 03 · Hills View Limestone Villa — FAC-00001 / PLA-00058
-  "3": buildWalkthroughTour("3", "FAC-00001", "PLA-00058", [
+  // 03 · Hills View Limestone Villa — FAC-00005 / PLA-00065 (east wing nodes)
+  "3": buildWalkthroughTour("3", "FAC-00005", "PLA-00065", [
     {
-      hotId: "HOT-00319",
+      hotId: "HOT-00375",
       name: { en: "Reception Lounge", ar: "صالة الاستقبال" },
       zone: { en: "Ground Level", ar: "الطابق الأرضي" },
       mapPos: { x: -0.55, y: 0.52 },
     },
     {
-      hotId: "HOT-00320",
+      hotId: "HOT-00376",
       name: { en: "Central Living Hall", ar: "الصالة المركزية" },
       zone: { en: "Ground Level", ar: "الطابق الأرضي" },
       mapPos: { x: -0.08, y: 0.28 },
     },
     {
-      hotId: "HOT-00321",
+      hotId: "HOT-00378",
       name: { en: "Dining & Kitchen Salon", ar: "صالة الطعام والمطبخ" },
       zone: { en: "Ground Level", ar: "الطابق الأرضي" },
       mapPos: { x: 0.46, y: 0.14 },
     },
     {
-      hotId: "HOT-00322",
+      hotId: "HOT-00380",
       name: { en: "Family Sitting Room", ar: "مجلس العائلة" },
       zone: { en: "West Wing", ar: "الجناح الغربي" },
       mapPos: { x: 0.34, y: -0.44 },
     },
     {
-      hotId: "HOT-00324",
+      hotId: "HOT-00383",
       name: { en: "Principal Bedroom", ar: "غرفة النوم الرئيسية" },
       zone: { en: "Upper Level", ar: "الطابق العلوي" },
       mapPos: { x: -0.22, y: -0.56 },
     },
     {
-      hotId: "HOT-00326",
+      hotId: "HOT-00386",
       name: { en: "Guest Suite", ar: "غرفة الضيوف" },
       zone: { en: "Upper Level", ar: "الطابق العلوي" },
       mapPos: { x: -0.62, y: -0.18 },
@@ -549,68 +549,68 @@ export const PROPERTY_TOURS: Record<string, PropertyTourManifest> = {
     },
   ]),
 
-  // 05 · Canal Pavilion Duplex — FAC-00002 / PLA-00020
-  "5": buildWalkthroughTour("5", "FAC-00002", "PLA-00020", [
+  // 05 · Canal Pavilion Duplex — FAC-00005 / PLA-00043
+  "5": buildWalkthroughTour("5", "FAC-00005", "PLA-00043", [
     {
-      hotId: "HOT-00081",
+      hotId: "HOT-00215",
       name: { en: "Duplex Entry Gallery", ar: "مدخل الدوبلكس" },
       zone: { en: "Lower Level", ar: "الطابق السفلي" },
       mapPos: { x: -0.55, y: 0.48 },
     },
     {
-      hotId: "HOT-00082",
+      hotId: "HOT-00216",
       name: { en: "Double-Height Living", ar: "الصالة ذات الارتفاع المزدوج" },
       zone: { en: "Lower Level", ar: "الطابق السفلي" },
       mapPos: { x: -0.04, y: 0.26 },
     },
     {
-      hotId: "HOT-00084",
+      hotId: "HOT-00217",
       name: { en: "Canal Dining Lounge", ar: "صالة طعام القناة" },
       zone: { en: "Lower Level", ar: "الطابق السفلي" },
       mapPos: { x: 0.48, y: 0.08 },
     },
     {
-      hotId: "HOT-00086",
+      hotId: "HOT-00218",
       name: { en: "Master Suite", ar: "الجناح الرئيسي" },
       zone: { en: "Upper Level", ar: "الطابق العلوي" },
       mapPos: { x: 0.18, y: -0.48 },
     },
     {
-      hotId: "HOT-00088",
+      hotId: "HOT-00219",
       name: { en: "Private Study & Guest", ar: "غرفة المكتب والضيوف" },
       zone: { en: "Upper Level", ar: "الطابق العلوي" },
       mapPos: { x: -0.44, y: -0.42 },
     },
   ]),
 
-  // 06 · Serenity Bay Sanctuary — FAC-00006 / PLA-00049
-  "6": buildWalkthroughTour("6", "FAC-00006", "PLA-00049", [
+  // 06 · Serenity Bay Sanctuary — FAC-00005 / PLA-00065 (west wing nodes)
+  "6": buildWalkthroughTour("6", "FAC-00005", "PLA-00065", [
     {
-      hotId: "HOT-00252",
+      hotId: "HOT-00388",
       name: { en: "Sanctuary Entry", ar: "مدخل الفيلا" },
       zone: { en: "Arrival", ar: "المدخل" },
       mapPos: { x: -0.56, y: 0.52 },
     },
     {
-      hotId: "HOT-00254",
+      hotId: "HOT-00390",
       name: { en: "Bayfront Salon", ar: "صالة الخليج الرئيسية" },
       zone: { en: "Main Wing", ar: "الجناح الرئيسي" },
       mapPos: { x: -0.08, y: 0.3 },
     },
     {
-      hotId: "HOT-00256",
+      hotId: "HOT-00392",
       name: { en: "Dining Pavilion", ar: "جناح الطعام" },
       zone: { en: "Main Wing", ar: "الجناح الرئيسي" },
       mapPos: { x: 0.45, y: 0.14 },
     },
     {
-      hotId: "HOT-00258",
+      hotId: "HOT-00394",
       name: { en: "Garden Lounge", ar: "صالة الحديقة" },
       zone: { en: "South Wing", ar: "الجناح الجنوبي" },
       mapPos: { x: 0.3, y: -0.46 },
     },
     {
-      hotId: "HOT-00260",
+      hotId: "HOT-00396",
       name: { en: "Principal Bedroom Suite", ar: "الجناح الرئيسي" },
       zone: { en: "Private Quarters", ar: "الجناح الخاص" },
       mapPos: { x: -0.34, y: -0.5 },
@@ -651,68 +651,68 @@ export const PROPERTY_TOURS: Record<string, PropertyTourManifest> = {
     },
   ]),
 
-  // 08 · Al-Wasl Heritage Compound — FAC-00006 / PLA-00051
-  "8": buildWalkthroughTour("8", "FAC-00006", "PLA-00051", [
+  // 08 · Al-Wasl Heritage Compound — FAC-00004 / PLA-00040
+  "8": buildWalkthroughTour("8", "FAC-00004", "PLA-00040", [
     {
-      hotId: "HOT-00272",
+      hotId: "HOT-00198",
       name: { en: "Courtyard Foyer", ar: "بهو الفناء الداخلي" },
       zone: { en: "Main Villa", ar: "الفيلا الرئيسية" },
       mapPos: { x: -0.56, y: 0.5 },
     },
     {
-      hotId: "HOT-00274",
+      hotId: "HOT-00200",
       name: { en: "Grand Majlis", ar: "المجلس الكبير" },
       zone: { en: "Main Villa", ar: "الفيلا الرئيسية" },
       mapPos: { x: -0.05, y: 0.28 },
     },
     {
-      hotId: "HOT-00276",
+      hotId: "HOT-00202",
       name: { en: "Family Salon", ar: "الصالة العائلية" },
       zone: { en: "Central Wing", ar: "الجناح الأوسط" },
       mapPos: { x: 0.48, y: 0.1 },
     },
     {
-      hotId: "HOT-00278",
+      hotId: "HOT-00204",
       name: { en: "Dining Pavilion", ar: "جناح الطعام" },
       zone: { en: "Central Wing", ar: "الجناح الأوسط" },
       mapPos: { x: 0.24, y: -0.46 },
     },
     {
-      hotId: "HOT-00280",
+      hotId: "HOT-00206",
       name: { en: "Royal Suite", ar: "الجناح الملكي" },
       zone: { en: "Private Wing", ar: "الجناح الخاص" },
       mapPos: { x: -0.42, y: -0.42 },
     },
   ]),
 
-  // 09 · Marina Crown Penthouse — FAC-00003 / PLA-00029
-  "9": buildWalkthroughTour("9", "FAC-00003", "PLA-00029", [
+  // 09 · Marina Crown Penthouse — FAC-00005 / PLA-00044 (upper level nodes)
+  "9": buildWalkthroughTour("9", "FAC-00005", "PLA-00044", [
     {
-      hotId: "HOT-00130",
+      hotId: "HOT-00229",
       name: { en: "Penthouse Reception", ar: "مدخل البنتهاوس" },
       zone: { en: "Arrival", ar: "المدخل" },
       mapPos: { x: -0.54, y: 0.48 },
     },
     {
-      hotId: "HOT-00131",
+      hotId: "HOT-00231",
       name: { en: "Marina View Salon", ar: "صالة إطلالة المارينا" },
       zone: { en: "Main Residence", ar: "الصالة الرئيسية" },
       mapPos: { x: -0.02, y: 0.28 },
     },
     {
-      hotId: "HOT-00132",
+      hotId: "HOT-00233",
       name: { en: "Dining & Lounge", ar: "صالة الطعام والاستراحة" },
       zone: { en: "Main Residence", ar: "الصالة الرئيسية" },
       mapPos: { x: 0.46, y: 0.08 },
     },
     {
-      hotId: "HOT-00134",
+      hotId: "HOT-00235",
       name: { en: "Principal Marina Suite", ar: "الجناح الرئيسي" },
       zone: { en: "Private Wing", ar: "الجناح الخاص" },
       mapPos: { x: 0.16, y: -0.48 },
     },
     {
-      hotId: "HOT-00135",
+      hotId: "HOT-00236",
       name: { en: "Guest Suite", ar: "جناح الضيوف" },
       zone: { en: "Private Wing", ar: "الجناح الخاص" },
       mapPos: { x: -0.44, y: -0.4 },
