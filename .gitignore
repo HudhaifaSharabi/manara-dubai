@@ -43,3 +43,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# R2 upload progress logs
+scripts/.r2-upload-*.txt
+.wrangler/

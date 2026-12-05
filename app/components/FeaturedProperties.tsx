@@ -32,13 +32,13 @@ gsap.registerPlugin(ScrollTrigger);
 
 type FilterKey = "all" | PropertyCategory | "saved";
 
-const FILTER_TABS: { key: FilterKey; en: string; ar: string }[] = [
-  { key: "all", en: "All", ar: "الكل" },
-  { key: "villa", en: "Villas", ar: "فلل" },
-  { key: "penthouse", en: "Penthouses", ar: "بنتهاوس" },
-  { key: "mansion", en: "Mansions", ar: "قصور" },
-  { key: "off-plan", en: "Off-Plan", ar: "على الخارطة" },
-];
+// const FILTER_TABS: { key: FilterKey; en: string; ar: string }[] = [
+//   { key: "all", en: "All", ar: "الكل" },
+//   { key: "villa", en: "Villas", ar: "فلل" },
+//   { key: "penthouse", en: "Penthouses", ar: "بنتهاوس" },
+//   { key: "mansion", en: "Mansions", ar: "قصور" },
+//   { key: "off-plan", en: "Off-Plan", ar: "على الخارطة" },
+// ];
 
 /**
  * Grand 50vh Architectural Photo Frame with 3D Tilt, Bronze Sunlight Sheen,
@@ -189,9 +189,8 @@ function InteractiveMuseumFrame({
         >
           <ArchArrowUpRight className="h-4 w-4 text-bronze-light" />
           <span
-            className={`mt-1 text-[9px] font-medium text-sand ${
-              isArabic ? "tracking-normal text-[11px]" : "tracking-[0.2em] uppercase"
-            }`}
+            className={`mt-1 text-[9px] font-medium text-sand ${isArabic ? "tracking-normal text-[11px]" : "tracking-[0.2em] uppercase"
+              }`}
           >
             {viewLabel}
           </span>
@@ -380,7 +379,7 @@ export default function FeaturedProperties() {
             </h2>
 
             <div className="flex flex-wrap items-center gap-5">
-              {FILTER_TABS.map((tab) => {
+              {/* {FILTER_TABS.map((tab) => {
                 const active = activeFilter === tab.key;
                 return (
                   <button
@@ -408,7 +407,7 @@ export default function FeaturedProperties() {
                     />
                   </button>
                 );
-              })}
+              })} */}
 
               {favorites.length > 0 && (
                 <button
@@ -417,11 +416,10 @@ export default function FeaturedProperties() {
                     setActiveFilter("saved");
                     setActiveSlide(1);
                   }}
-                  className={`relative inline-flex items-center gap-1.5 pb-1 text-xs font-medium transition-colors cursor-pointer ${
-                    activeFilter === "saved"
-                      ? "text-bronze"
-                      : "text-stone hover:text-bronze"
-                  }`}
+                  className={`relative inline-flex items-center gap-1.5 pb-1 text-xs font-medium transition-colors cursor-pointer ${activeFilter === "saved"
+                    ? "text-bronze"
+                    : "text-stone hover:text-bronze"
+                    }`}
                 >
                   <ArchBookmarkIcon className="h-3.5 w-3.5" filled />
                   <span>
@@ -430,9 +428,8 @@ export default function FeaturedProperties() {
                       : `Saved (${favorites.length})`}
                   </span>
                   <span
-                    className={`absolute bottom-0 inset-x-0 h-px bg-bronze transition-transform duration-300 ${
-                      activeFilter === "saved" ? "scale-x-100" : "scale-x-0"
-                    }`}
+                    className={`absolute bottom-0 inset-x-0 h-px bg-bronze transition-transform duration-300 ${activeFilter === "saved" ? "scale-x-100" : "scale-x-0"
+                      }`}
                   />
                 </button>
               )}
@@ -451,11 +448,10 @@ export default function FeaturedProperties() {
                     type="button"
                     onClick={() => setCurrency(code)}
                     aria-pressed={currency === code}
-                    className={`transition-colors cursor-pointer ${
-                      currency === code
-                        ? "text-bronze font-semibold"
-                        : "text-stone hover:text-espresso"
-                    }`}
+                    className={`transition-colors cursor-pointer ${currency === code
+                      ? "text-bronze font-semibold"
+                      : "text-stone hover:text-espresso"
+                      }`}
                   >
                     {code}
                   </button>
@@ -587,11 +583,10 @@ export default function FeaturedProperties() {
                           onClick={() => toggleFavorite(prop.id)}
                           aria-label={isArabic ? "حفظ المسكن" : "Save residence"}
                           aria-pressed={favorited}
-                          className={`inline-flex h-8 w-8 items-center justify-center rounded-full border transition cursor-pointer ${
-                            favorited
-                              ? "border-bronze bg-bronze text-travertine"
-                              : "border-espresso/15 bg-travertine text-espresso hover:border-bronze hover:text-bronze"
-                          }`}
+                          className={`inline-flex h-8 w-8 items-center justify-center rounded-full border transition cursor-pointer ${favorited
+                            ? "border-bronze bg-bronze text-travertine"
+                            : "border-espresso/15 bg-travertine text-espresso hover:border-bronze hover:text-bronze"
+                            }`}
                         >
                           <ArchBookmarkIcon
                             className="h-3.5 w-3.5"
@@ -604,22 +599,20 @@ export default function FeaturedProperties() {
                           onClick={() => toggleCompare(prop.id)}
                           aria-label={isArabic ? "مقارنة" : "Compare"}
                           aria-pressed={compared}
-                          className={`inline-flex h-8 w-8 items-center justify-center rounded-full border transition cursor-pointer ${
-                            compared
-                              ? "border-espresso bg-espresso text-travertine"
-                              : "border-espresso/15 bg-travertine text-espresso hover:border-bronze hover:text-bronze"
-                          }`}
+                          className={`inline-flex h-8 w-8 items-center justify-center rounded-full border transition cursor-pointer ${compared
+                            ? "border-espresso bg-espresso text-travertine"
+                            : "border-espresso/15 bg-travertine text-espresso hover:border-bronze hover:text-bronze"
+                            }`}
                         >
                           <ArchCompareIcon className="h-3.5 w-3.5" />
                         </button>
 
                         <Link
                           href={prop.tourUrl}
-                          className={`group/tour inline-flex items-center gap-1.5 rounded-full border border-bronze/65 bg-travertine px-3.5 sm:px-4 py-1.5 text-[11px] font-medium text-espresso transition-all duration-300 hover:bg-bronze hover:border-bronze hover:text-travertine whitespace-nowrap ${
-                            isArabic
-                              ? "tracking-normal text-xs"
-                              : "tracking-[0.14em] uppercase"
-                          }`}
+                          className={`group/tour inline-flex items-center gap-1.5 rounded-full border border-bronze/65 bg-travertine px-3.5 sm:px-4 py-1.5 text-[11px] font-medium text-espresso transition-all duration-300 hover:bg-bronze hover:border-bronze hover:text-travertine whitespace-nowrap ${isArabic
+                            ? "tracking-normal text-xs"
+                            : "tracking-[0.14em] uppercase"
+                            }`}
                         >
                           <Spatial360Icon className="h-3.5 w-3.5 text-bronze transition-colors group-hover/tour:text-travertine" />
                           <span>{t.featured.immersiveTour}</span>
@@ -627,11 +620,10 @@ export default function FeaturedProperties() {
 
                         <Link
                           href={`/property/${prop.id}`}
-                          className={`inline-flex items-center gap-1.5 rounded-full bg-espresso px-4 sm:px-5 py-1.5 text-[11px] font-medium text-travertine transition-all duration-300 hover:bg-bronze whitespace-nowrap ${
-                            isArabic
-                              ? "tracking-normal text-xs"
-                              : "tracking-[0.14em] uppercase"
-                          }`}
+                          className={`inline-flex items-center gap-1.5 rounded-full bg-espresso px-4 sm:px-5 py-1.5 text-[11px] font-medium text-travertine transition-all duration-300 hover:bg-bronze whitespace-nowrap ${isArabic
+                            ? "tracking-normal text-xs"
+                            : "tracking-[0.14em] uppercase"
+                            }`}
                         >
                           <span>{t.featured.viewDetails}</span>
                           <ArchArrowUpRight className="h-3.5 w-3.5" />
@@ -658,9 +650,8 @@ export default function FeaturedProperties() {
       <div className="container mx-auto px-5 md:px-10 shrink-0">
         <div className="hidden lg:flex items-center gap-6">
           <span
-            className={`text-[10px] text-stone shrink-0 ${
-              isArabic ? "tracking-normal text-xs" : "tracking-[0.24em] uppercase"
-            }`}
+            className={`text-[10px] text-stone shrink-0 ${isArabic ? "tracking-normal text-xs" : "tracking-[0.24em] uppercase"
+              }`}
           >
             {isArabic ? "مرّر للتنقل بين المساكن" : "Scroll to Explore Residences"}
           </span>
