@@ -1,0 +1,1979 @@
+{
+  "2": [
+    {
+      "id": "HOT-00359",
+      "index": "01",
+      "name": {
+        "en": "Sky Entry Gallery",
+        "ar": "بهو البنتهاوس"
+      },
+      "zone": {
+        "en": "Private Lift Lobby",
+        "ar": "مدخل المصعد الخاص"
+      },
+      "story": {
+        "en": "A serene arrival framed by honed stone floors, concealed warm light, and quiet architectural proportion.",
+        "ar": "استقبال هادئ يجمع بين الرخام الطبيعي المصقول والإضاءة المخفية الدافئة بتوازن معماري متقن."
+      },
+      "facilitiesId": "FAC-00005",
+      "placeId": "PLA-00065",
+      "tileBase": "HOT-00359",
+      "preview": "HOT-00359",
+      "tilePath": "FAC-00005/PLA-00065/HOT-00359",
+      "maxLevel": 4,
+      "mapPos": {
+        "x": -0.6,
+        "y": 0.5
+      },
+      "hotspots": [
+        {
+          "id": "HOT-00359-to-HOT-00360-next",
+          "target": "HOT-00360",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00360",
+          "position": [
+            0.178,
+            -0.95,
+            -1.311
+          ],
+          "label": {
+            "en": "Panoramic Sky Salon",
+            "ar": "الصالة البانورامية"
+          }
+        }
+      ],
+      "styleVariants": [
+        {
+          "id": "HOT-00359-style-signature",
+          "name": {
+            "en": "Signature Travertine",
+            "ar": "الترافرتين الكلاسيكي"
+          },
+          "subtitle": {
+            "en": "Warm Sand & Espresso",
+            "ar": "رملي دافئ وإسبرسو"
+          },
+          "palette": [
+            "#E6DEC8",
+            "#A67C52",
+            "#24201D"
+          ],
+          "tilePath": "FAC-00005/PLA-00065/HOT-00359"
+        },
+        {
+          "id": "HOT-00359-style-noir",
+          "name": {
+            "en": "Obsidian & Cognac",
+            "ar": "الأسود الفاخر والجلد"
+          },
+          "subtitle": {
+            "en": "Smoked Leather & Brass",
+            "ar": "جلد داكن ونحاس"
+          },
+          "palette": [
+            "#1F1D1B",
+            "#8C5A34",
+            "#C9A67E"
+          ],
+          "tilePath": "FAC-00001/PLA-00058/HOT-00320"
+        },
+        {
+          "id": "HOT-00359-style-ivory",
+          "name": {
+            "en": "Alabaster Minimal",
+            "ar": "الألاباستر العصري"
+          },
+          "subtitle": {
+            "en": "Sunlit Ivory & Oak",
+            "ar": "عاجي مشرق وبلوط"
+          },
+          "palette": [
+            "#FAF8F4",
+            "#D8CFC0",
+            "#9E8466"
+          ],
+          "tilePath": "FAC-00006/PLA-00049/HOT-00254"
+        }
+      ],
+      "furnitureItems": [],
+      "materialPins": [
+        {
+          "id": "HOT-00359-mat-travertine",
+          "position": [
+            0.82,
+            -0.58,
+            0
+          ],
+          "category": {
+            "en": "Flooring",
+            "ar": "الأرضيات"
+          },
+          "title": {
+            "en": "Book-Matched Natural Marble",
+            "ar": "رخام طبيعي معرّق متناظر"
+          },
+          "material": {
+            "en": "Honed Crema Marfil & Travertine",
+            "ar": "ترافرتين ورخام طبيعي مصقول"
+          },
+          "detail": {
+            "en": "Large-format hand-selected slabs laid with micro-grout joints for seamless gallery reflections.",
+            "ar": "ألواح رخامية كبيرة منتقاة يدوياً بفواصل دقيقة تمنح انعكاساً معمارياً متصلاً في كامل المساحة."
+          },
+          "spec": {
+            "en": "24mm Honed Slab · Thermal-Cool",
+            "ar": "سماكة 24 مم · بارد الملمس"
+          }
+        },
+        {
+          "id": "HOT-00359-mat-lighting",
+          "position": [
+            -0.378,
+            0.62,
+            0.728
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الإضاءة المعمارية"
+          },
+          "title": {
+            "en": "Recessed Warm Cove Lighting",
+            "ar": "إضاءة مخفية دافئة 2700K"
+          },
+          "material": {
+            "en": "2700K Dimmable Architectural LED",
+            "ar": "إضاءة LED معمارية قابلة للتعتيم"
+          },
+          "detail": {
+            "en": "Scene-programmable warm indirect ceiling coves designed for effortless Day-to-Evening ambiance.",
+            "ar": "إضاءة سقف مخفية مبرمجة بالمشاهد تتيح الانتقال السلس بين أجواء النهار والمساء بلمسة واحدة."
+          },
+          "spec": {
+            "en": "CRI 97+ · Lutron Smart Dimming",
+            "ar": "نقاء ألوان CRI 97+ · تحكم ذكي"
+          }
+        },
+        {
+          "id": "HOT-00359-mat-joinery",
+          "position": [
+            -0.471,
+            0.08,
+            -0.671
+          ],
+          "category": {
+            "en": "Craftsmanship",
+            "ar": "الأعمال الخشبية"
+          },
+          "title": {
+            "en": "Bespoke Dark Walnut Joinery",
+            "ar": "أعمال خشب الجوز الداكن المخصصة"
+          },
+          "material": {
+            "en": "Matte Smoked European Walnut",
+            "ar": "خشب جوز أوروبي مدخن مطفي"
+          },
+          "detail": {
+            "en": "Full-height acoustic wall paneling and solid timber portals finished in satin architectural lacquer.",
+            "ar": "كسوة جدارية عازلة للصوت وأبواب خشبية مصمتة بارتفاع كامل ومشطبة بطلاء معماري مطفي."
+          },
+          "spec": {
+            "en": "Acoustic Rated · Brass Hardware",
+            "ar": "عزل صوتي عالي · مقابض برونزية"
+          }
+        }
+      ]
+    },
+    {
+      "id": "HOT-00360",
+      "index": "02",
+      "name": {
+        "en": "Panoramic Sky Salon",
+        "ar": "الصالة البانورامية"
+      },
+      "zone": {
+        "en": "Main Residence",
+        "ar": "المساحة الرئيسية"
+      },
+      "story": {
+        "en": "Generous living volume designed for effortless hosting, acoustic serenity, and natural daylight flow.",
+        "ar": "مساحة معيشة رحبة صُممت للضيافة الراقية مع هدوء صوتي وانسيابية طبيعية للضوء."
+      },
+      "facilitiesId": "FAC-00005",
+      "placeId": "PLA-00065",
+      "tileBase": "HOT-00360",
+      "preview": "HOT-00360",
+      "tilePath": "FAC-00005/PLA-00065/HOT-00360",
+      "maxLevel": 4,
+      "mapPos": {
+        "x": -0.12,
+        "y": 0.32
+      },
+      "hotspots": [
+        {
+          "id": "HOT-00360-to-HOT-00362-next",
+          "target": "HOT-00362",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00362",
+          "position": [
+            1.433,
+            -0.95,
+            -0.371
+          ],
+          "label": {
+            "en": "Boulevard Dining Room",
+            "ar": "غرفة الطعام"
+          }
+        },
+        {
+          "id": "HOT-00360-to-HOT-00359-prev",
+          "target": "HOT-00359",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00359",
+          "position": [
+            -1.386,
+            -0.95,
+            0.52
+          ],
+          "label": {
+            "en": "Sky Entry Gallery",
+            "ar": "بهو البنتهاوس"
+          }
+        },
+        {
+          "id": "HOT-00360-to-HOT-00365-branch",
+          "target": "HOT-00365",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00365",
+          "position": [
+            1.03,
+            -0.95,
+            -1.062
+          ],
+          "label": {
+            "en": "Chef's Show Kitchen",
+            "ar": "مطبخ الضيافة"
+          }
+        }
+      ],
+      "styleVariants": [
+        {
+          "id": "HOT-00360-style-signature",
+          "name": {
+            "en": "Signature Travertine",
+            "ar": "الترافرتين الكلاسيكي"
+          },
+          "subtitle": {
+            "en": "Warm Sand & Espresso",
+            "ar": "رملي دافئ وإسبرسو"
+          },
+          "palette": [
+            "#E6DEC8",
+            "#A67C52",
+            "#24201D"
+          ],
+          "tilePath": "FAC-00005/PLA-00065/HOT-00360"
+        },
+        {
+          "id": "HOT-00360-style-noir",
+          "name": {
+            "en": "Obsidian & Cognac",
+            "ar": "الأسود الفاخر والجلد"
+          },
+          "subtitle": {
+            "en": "Smoked Leather & Brass",
+            "ar": "جلد داكن ونحاس"
+          },
+          "palette": [
+            "#1F1D1B",
+            "#8C5A34",
+            "#C9A67E"
+          ],
+          "tilePath": "FAC-00004/PLA-00033/HOT-00150"
+        },
+        {
+          "id": "HOT-00360-style-ivory",
+          "name": {
+            "en": "Alabaster Minimal",
+            "ar": "الألاباستر العصري"
+          },
+          "subtitle": {
+            "en": "Sunlit Ivory & Oak",
+            "ar": "عاجي مشرق وبلوط"
+          },
+          "palette": [
+            "#FAF8F4",
+            "#D8CFC0",
+            "#9E8466"
+          ],
+          "tilePath": "FAC-00002/PLA-00020/HOT-00082"
+        }
+      ],
+      "furnitureItems": [
+        {
+          "id": "HOT-00360-furn-sofa",
+          "position": [
+            0.669,
+            -0.34,
+            0.508
+          ],
+          "category": {
+            "en": "Seating",
+            "ar": "الجلوس"
+          },
+          "name": {
+            "en": "Modular Velvet Lounge Sofa",
+            "ar": "كنبة مخملية فاخرة مخصصة"
+          },
+          "brand": {
+            "en": "Minotti · Made in Italy",
+            "ar": "مينوتي · صناعة إيطالية"
+          },
+          "material": {
+            "en": "Cashmere-blend velvet & kiln-dried walnut plinth",
+            "ar": "مخمل ممزوج بالكشمير مع قاعدة من خشب الجوز المجفف"
+          },
+          "dimensions": {
+            "en": "340 × 112 × 76 cm",
+            "ar": "340 × 112 × 76 سم"
+          },
+          "colors": [
+            "#E6DEC8",
+            "#7A2E43",
+            "#2A2420"
+          ],
+          "priceAed": 94000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Deep architectural seating tailored specifically for this salon's proportions with stain-shield couture upholstery.",
+            "ar": "جلسة عميقة مفصّلة خصيصاً لمقاسات هذه الصالة بتنجيد فاخر مقاوم للبقع ومصمم للاستخدام اليومي الراقي."
+          }
+        },
+        {
+          "id": "HOT-00360-furn-table",
+          "position": [
+            -0.494,
+            -0.52,
+            0.679
+          ],
+          "category": {
+            "en": "Centerpiece",
+            "ar": "طاولة الوسط"
+          },
+          "name": {
+            "en": "Sculpted Travertine & Brass Table",
+            "ar": "طاولة ترافرتين ونحاس مصقول"
+          },
+          "brand": {
+            "en": "Baxter · Como, Italy",
+            "ar": "باكستر · إيطاليا"
+          },
+          "material": {
+            "en": "Honed Roman Travertine top with hand-burnished bronze base",
+            "ar": "سطح ترافرتين روماني مصقول مع قاعدة من البرونز المعتّق يدوياً"
+          },
+          "dimensions": {
+            "en": "160 × 95 × 36 cm",
+            "ar": "160 × 95 × 36 سم"
+          },
+          "colors": [
+            "#DFD5C3",
+            "#A67C52",
+            "#161412"
+          ],
+          "priceAed": 42000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Monolithic low-profile table anchoring the reception salon with rounded bullnose edges.",
+            "ar": "طاولة منخفضة بتصميم نحتي متكامل وحواف ناعمة مصقولة تتوسط الصالة بتناغم تام."
+          }
+        },
+        {
+          "id": "HOT-00360-furn-console",
+          "position": [
+            -0.689,
+            -0.22,
+            -0.48
+          ],
+          "category": {
+            "en": "Accent Piece",
+            "ar": "قطعة مميزة"
+          },
+          "name": {
+            "en": "Smoked Walnut & Gold Inlay Console",
+            "ar": "كونسول خشب الجوز المطعّم بالذهب"
+          },
+          "brand": {
+            "en": "Poliform · Bespoke Edition",
+            "ar": "بوليفورم · إصدار خاص"
+          },
+          "material": {
+            "en": "Smoked walnut veneer with brushed brass geometric inlay",
+            "ar": "خشب جوز مدخن مع تطعيمات هندسية من النحاس المصقول"
+          },
+          "dimensions": {
+            "en": "180 × 48 × 82 cm",
+            "ar": "180 × 48 × 82 سم"
+          },
+          "colors": [
+            "#3A281E",
+            "#C9A67E",
+            "#F5F1EA"
+          ],
+          "priceAed": 36500,
+          "includedInSale": true,
+          "detail": {
+            "en": "Handcrafted entry and gallery console paired with an architectural brass-framed mirror.",
+            "ar": "كونسول استقبال مصنوع يدوياً يتكامل مع مرآة بإطار نحاسي هندسي فريد."
+          }
+        },
+        {
+          "id": "HOT-00360-furn-chandelier",
+          "position": [
+            0.466,
+            0.52,
+            -0.699
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الثريا والإضاءة"
+          },
+          "name": {
+            "en": "Warm Recessed & Brass Architectural Halo",
+            "ar": "إضاءة معمارية دافئة بإطار برونزي"
+          },
+          "brand": {
+            "en": "Flos Architectural",
+            "ar": "فلوس للإضاءة المعمارية"
+          },
+          "material": {
+            "en": "Brushed champagne bronze & optical alabaster diffuser",
+            "ar": "برونز شامبين مصقول مع ناشر ضوئي من الألاباستر"
+          },
+          "dimensions": {
+            "en": "Ø 120 × 28 cm",
+            "ar": "قطر 120 × ارتفاع 28 سم"
+          },
+          "colors": [
+            "#C9A67E",
+            "#FAF8F4",
+            "#24201D"
+          ],
+          "priceAed": 58000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Tunable 2400K–3000K architectural lighting integrated directly with the residence's smart scene keypad.",
+            "ar": "إضاءة معمارية قابلة لتعديل الدفء (2400K–3000K) ومرتبطة بنظام المنزل الذكي."
+          }
+        }
+      ],
+      "materialPins": [
+        {
+          "id": "HOT-00360-mat-travertine",
+          "position": [
+            0.541,
+            -0.58,
+            0.616
+          ],
+          "category": {
+            "en": "Flooring",
+            "ar": "الأرضيات"
+          },
+          "title": {
+            "en": "Book-Matched Natural Marble",
+            "ar": "رخام طبيعي معرّق متناظر"
+          },
+          "material": {
+            "en": "Honed Crema Marfil & Travertine",
+            "ar": "ترافرتين ورخام طبيعي مصقول"
+          },
+          "detail": {
+            "en": "Large-format hand-selected slabs laid with micro-grout joints for seamless gallery reflections.",
+            "ar": "ألواح رخامية كبيرة منتقاة يدوياً بفواصل دقيقة تمنح انعكاساً معمارياً متصلاً في كامل المساحة."
+          },
+          "spec": {
+            "en": "24mm Honed Slab · Thermal-Cool",
+            "ar": "سماكة 24 مم · بارد الملمس"
+          }
+        },
+        {
+          "id": "HOT-00360-mat-lighting",
+          "position": [
+            -0.796,
+            0.62,
+            0.196
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الإضاءة المعمارية"
+          },
+          "title": {
+            "en": "Recessed Warm Cove Lighting",
+            "ar": "إضاءة مخفية دافئة 2700K"
+          },
+          "material": {
+            "en": "2700K Dimmable Architectural LED",
+            "ar": "إضاءة LED معمارية قابلة للتعتيم"
+          },
+          "detail": {
+            "en": "Scene-programmable warm indirect ceiling coves designed for effortless Day-to-Evening ambiance.",
+            "ar": "إضاءة سقف مخفية مبرمجة بالمشاهد تتيح الانتقال السلس بين أجواء النهار والمساء بلمسة واحدة."
+          },
+          "spec": {
+            "en": "CRI 97+ · Lutron Smart Dimming",
+            "ar": "نقاء ألوان CRI 97+ · تحكم ذكي"
+          }
+        },
+        {
+          "id": "HOT-00360-mat-joinery",
+          "position": [
+            0.193,
+            0.08,
+            -0.797
+          ],
+          "category": {
+            "en": "Craftsmanship",
+            "ar": "الأعمال الخشبية"
+          },
+          "title": {
+            "en": "Bespoke Dark Walnut Joinery",
+            "ar": "أعمال خشب الجوز الداكن المخصصة"
+          },
+          "material": {
+            "en": "Matte Smoked European Walnut",
+            "ar": "خشب جوز أوروبي مدخن مطفي"
+          },
+          "detail": {
+            "en": "Full-height acoustic wall paneling and solid timber portals finished in satin architectural lacquer.",
+            "ar": "كسوة جدارية عازلة للصوت وأبواب خشبية مصمتة بارتفاع كامل ومشطبة بطلاء معماري مطفي."
+          },
+          "spec": {
+            "en": "Acoustic Rated · Brass Hardware",
+            "ar": "عزل صوتي عالي · مقابض برونزية"
+          }
+        }
+      ]
+    },
+    {
+      "id": "HOT-00362",
+      "index": "03",
+      "name": {
+        "en": "Boulevard Dining Room",
+        "ar": "غرفة الطعام"
+      },
+      "zone": {
+        "en": "Main Residence",
+        "ar": "المساحة الرئيسية"
+      },
+      "story": {
+        "en": "Formal entertaining zone uniting sculptural timber joinery with timeless warm stone surfaces.",
+        "ar": "جناح ضيافة وطعام يجمع بين دقة الأعمال الخشبية الفاخرة والأسطح الحجرية الدافئة."
+      },
+      "facilitiesId": "FAC-00005",
+      "placeId": "PLA-00065",
+      "tileBase": "HOT-00362",
+      "preview": "HOT-00362",
+      "tilePath": "FAC-00005/PLA-00065/HOT-00362",
+      "maxLevel": 4,
+      "mapPos": {
+        "x": 0.42,
+        "y": 0.18
+      },
+      "hotspots": [
+        {
+          "id": "HOT-00362-to-HOT-00365-next",
+          "target": "HOT-00365",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00365",
+          "position": [
+            0.279,
+            -0.95,
+            -1.453
+          ],
+          "label": {
+            "en": "Chef's Show Kitchen",
+            "ar": "مطبخ الضيافة"
+          }
+        },
+        {
+          "id": "HOT-00362-to-HOT-00360-prev",
+          "target": "HOT-00360",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00360",
+          "position": [
+            -1.433,
+            -0.95,
+            0.371
+          ],
+          "label": {
+            "en": "Panoramic Sky Salon",
+            "ar": "الصالة البانورامية"
+          }
+        }
+      ],
+      "styleVariants": [
+        {
+          "id": "HOT-00362-style-signature",
+          "name": {
+            "en": "Signature Travertine",
+            "ar": "الترافرتين الكلاسيكي"
+          },
+          "subtitle": {
+            "en": "Warm Sand & Espresso",
+            "ar": "رملي دافئ وإسبرسو"
+          },
+          "palette": [
+            "#E6DEC8",
+            "#A67C52",
+            "#24201D"
+          ],
+          "tilePath": "FAC-00005/PLA-00065/HOT-00362"
+        },
+        {
+          "id": "HOT-00362-style-noir",
+          "name": {
+            "en": "Obsidian & Cognac",
+            "ar": "الأسود الفاخر والجلد"
+          },
+          "subtitle": {
+            "en": "Smoked Leather & Brass",
+            "ar": "جلد داكن ونحاس"
+          },
+          "palette": [
+            "#1F1D1B",
+            "#8C5A34",
+            "#C9A67E"
+          ],
+          "tilePath": "FAC-00006/PLA-00049/HOT-00254"
+        },
+        {
+          "id": "HOT-00362-style-ivory",
+          "name": {
+            "en": "Alabaster Minimal",
+            "ar": "الألاباستر العصري"
+          },
+          "subtitle": {
+            "en": "Sunlit Ivory & Oak",
+            "ar": "عاجي مشرق وبلوط"
+          },
+          "palette": [
+            "#FAF8F4",
+            "#D8CFC0",
+            "#9E8466"
+          ],
+          "tilePath": "FAC-00005/PLA-00065/HOT-00360"
+        }
+      ],
+      "furnitureItems": [
+        {
+          "id": "HOT-00362-furn-sofa",
+          "position": [
+            0.225,
+            -0.34,
+            0.809
+          ],
+          "category": {
+            "en": "Seating",
+            "ar": "الجلوس"
+          },
+          "name": {
+            "en": "Modular Velvet Lounge Sofa",
+            "ar": "كنبة مخملية فاخرة مخصصة"
+          },
+          "brand": {
+            "en": "Minotti · Made in Italy",
+            "ar": "مينوتي · صناعة إيطالية"
+          },
+          "material": {
+            "en": "Cashmere-blend velvet & kiln-dried walnut plinth",
+            "ar": "مخمل ممزوج بالكشمير مع قاعدة من خشب الجوز المجفف"
+          },
+          "dimensions": {
+            "en": "340 × 112 × 76 cm",
+            "ar": "340 × 112 × 76 سم"
+          },
+          "colors": [
+            "#E6DEC8",
+            "#7A2E43",
+            "#2A2420"
+          ],
+          "priceAed": 94000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Deep architectural seating tailored specifically for this salon's proportions with stain-shield couture upholstery.",
+            "ar": "جلسة عميقة مفصّلة خصيصاً لمقاسات هذه الصالة بتنجيد فاخر مقاوم للبقع ومصمم للاستخدام اليومي الراقي."
+          }
+        },
+        {
+          "id": "HOT-00362-furn-table",
+          "position": [
+            -0.805,
+            -0.52,
+            0.241
+          ],
+          "category": {
+            "en": "Centerpiece",
+            "ar": "طاولة الوسط"
+          },
+          "name": {
+            "en": "Sculpted Travertine & Brass Table",
+            "ar": "طاولة ترافرتين ونحاس مصقول"
+          },
+          "brand": {
+            "en": "Baxter · Como, Italy",
+            "ar": "باكستر · إيطاليا"
+          },
+          "material": {
+            "en": "Honed Roman Travertine top with hand-burnished bronze base",
+            "ar": "سطح ترافرتين روماني مصقول مع قاعدة من البرونز المعتّق يدوياً"
+          },
+          "dimensions": {
+            "en": "160 × 95 × 36 cm",
+            "ar": "160 × 95 × 36 سم"
+          },
+          "colors": [
+            "#DFD5C3",
+            "#A67C52",
+            "#161412"
+          ],
+          "priceAed": 42000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Monolithic low-profile table anchoring the reception salon with rounded bullnose edges.",
+            "ar": "طاولة منخفضة بتصميم نحتي متكامل وحواف ناعمة مصقولة تتوسط الصالة بتناغم تام."
+          }
+        },
+        {
+          "id": "HOT-00362-furn-console",
+          "position": [
+            -0.258,
+            -0.22,
+            -0.799
+          ],
+          "category": {
+            "en": "Accent Piece",
+            "ar": "قطعة مميزة"
+          },
+          "name": {
+            "en": "Smoked Walnut & Gold Inlay Console",
+            "ar": "كونسول خشب الجوز المطعّم بالذهب"
+          },
+          "brand": {
+            "en": "Poliform · Bespoke Edition",
+            "ar": "بوليفورم · إصدار خاص"
+          },
+          "material": {
+            "en": "Smoked walnut veneer with brushed brass geometric inlay",
+            "ar": "خشب جوز مدخن مع تطعيمات هندسية من النحاس المصقول"
+          },
+          "dimensions": {
+            "en": "180 × 48 × 82 cm",
+            "ar": "180 × 48 × 82 سم"
+          },
+          "colors": [
+            "#3A281E",
+            "#C9A67E",
+            "#F5F1EA"
+          ],
+          "priceAed": 36500,
+          "includedInSale": true,
+          "detail": {
+            "en": "Handcrafted entry and gallery console paired with an architectural brass-framed mirror.",
+            "ar": "كونسول استقبال مصنوع يدوياً يتكامل مع مرآة بإطار نحاسي هندسي فريد."
+          }
+        },
+        {
+          "id": "HOT-00362-furn-chandelier",
+          "position": [
+            0.794,
+            0.52,
+            -0.275
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الثريا والإضاءة"
+          },
+          "name": {
+            "en": "Warm Recessed & Brass Architectural Halo",
+            "ar": "إضاءة معمارية دافئة بإطار برونزي"
+          },
+          "brand": {
+            "en": "Flos Architectural",
+            "ar": "فلوس للإضاءة المعمارية"
+          },
+          "material": {
+            "en": "Brushed champagne bronze & optical alabaster diffuser",
+            "ar": "برونز شامبين مصقول مع ناشر ضوئي من الألاباستر"
+          },
+          "dimensions": {
+            "en": "Ø 120 × 28 cm",
+            "ar": "قطر 120 × ارتفاع 28 سم"
+          },
+          "colors": [
+            "#C9A67E",
+            "#FAF8F4",
+            "#24201D"
+          ],
+          "priceAed": 58000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Tunable 2400K–3000K architectural lighting integrated directly with the residence's smart scene keypad.",
+            "ar": "إضاءة معمارية قابلة لتعديل الدفء (2400K–3000K) ومرتبطة بنظام المنزل الذكي."
+          }
+        }
+      ],
+      "materialPins": [
+        {
+          "id": "HOT-00362-mat-travertine",
+          "position": [
+            -0.106,
+            -0.58,
+            0.813
+          ],
+          "category": {
+            "en": "Flooring",
+            "ar": "الأرضيات"
+          },
+          "title": {
+            "en": "Book-Matched Natural Marble",
+            "ar": "رخام طبيعي معرّق متناظر"
+          },
+          "material": {
+            "en": "Honed Crema Marfil & Travertine",
+            "ar": "ترافرتين ورخام طبيعي مصقول"
+          },
+          "detail": {
+            "en": "Large-format hand-selected slabs laid with micro-grout joints for seamless gallery reflections.",
+            "ar": "ألواح رخامية كبيرة منتقاة يدوياً بفواصل دقيقة تمنح انعكاساً معمارياً متصلاً في كامل المساحة."
+          },
+          "spec": {
+            "en": "24mm Honed Slab · Thermal-Cool",
+            "ar": "سماكة 24 مم · بارد الملمس"
+          }
+        },
+        {
+          "id": "HOT-00362-mat-lighting",
+          "position": [
+            -0.673,
+            0.62,
+            -0.469
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الإضاءة المعمارية"
+          },
+          "title": {
+            "en": "Recessed Warm Cove Lighting",
+            "ar": "إضاءة مخفية دافئة 2700K"
+          },
+          "material": {
+            "en": "2700K Dimmable Architectural LED",
+            "ar": "إضاءة LED معمارية قابلة للتعتيم"
+          },
+          "detail": {
+            "en": "Scene-programmable warm indirect ceiling coves designed for effortless Day-to-Evening ambiance.",
+            "ar": "إضاءة سقف مخفية مبرمجة بالمشاهد تتيح الانتقال السلس بين أجواء النهار والمساء بلمسة واحدة."
+          },
+          "spec": {
+            "en": "CRI 97+ · Lutron Smart Dimming",
+            "ar": "نقاء ألوان CRI 97+ · تحكم ذكي"
+          }
+        },
+        {
+          "id": "HOT-00362-mat-joinery",
+          "position": [
+            0.726,
+            0.08,
+            -0.381
+          ],
+          "category": {
+            "en": "Craftsmanship",
+            "ar": "الأعمال الخشبية"
+          },
+          "title": {
+            "en": "Bespoke Dark Walnut Joinery",
+            "ar": "أعمال خشب الجوز الداكن المخصصة"
+          },
+          "material": {
+            "en": "Matte Smoked European Walnut",
+            "ar": "خشب جوز أوروبي مدخن مطفي"
+          },
+          "detail": {
+            "en": "Full-height acoustic wall paneling and solid timber portals finished in satin architectural lacquer.",
+            "ar": "كسوة جدارية عازلة للصوت وأبواب خشبية مصمتة بارتفاع كامل ومشطبة بطلاء معماري مطفي."
+          },
+          "spec": {
+            "en": "Acoustic Rated · Brass Hardware",
+            "ar": "عزل صوتي عالي · مقابض برونزية"
+          }
+        }
+      ]
+    },
+    {
+      "id": "HOT-00365",
+      "index": "04",
+      "name": {
+        "en": "Chef's Show Kitchen",
+        "ar": "مطبخ الضيافة"
+      },
+      "zone": {
+        "en": "Culinary Wing",
+        "ar": "جناح الضيافة"
+      },
+      "story": {
+        "en": "Intimate private sanctuary finished in tactile fabrics, soft recessed coves, and bespoke detailing.",
+        "ar": "مساحة خاصة هادئة بتشطيبات فاخرة وتفاصيل إضاءة مخفية تمنح أقصى درجات الراحة والخصوصية."
+      },
+      "facilitiesId": "FAC-00005",
+      "placeId": "PLA-00065",
+      "tileBase": "HOT-00365",
+      "preview": "HOT-00365",
+      "tilePath": "FAC-00005/PLA-00065/HOT-00365",
+      "maxLevel": 4,
+      "mapPos": {
+        "x": 0.52,
+        "y": -0.34
+      },
+      "hotspots": [
+        {
+          "id": "HOT-00365-to-HOT-00368-next",
+          "target": "HOT-00368",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00368",
+          "position": [
+            -1.364,
+            -0.95,
+            -0.574
+          ],
+          "label": {
+            "en": "Master Horizon Suite",
+            "ar": "جناح النوم الرئيسي"
+          }
+        },
+        {
+          "id": "HOT-00365-to-HOT-00362-prev",
+          "target": "HOT-00362",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00362",
+          "position": [
+            -0.279,
+            -0.95,
+            1.453
+          ],
+          "label": {
+            "en": "Boulevard Dining Room",
+            "ar": "غرفة الطعام"
+          }
+        },
+        {
+          "id": "HOT-00365-to-HOT-00360-return",
+          "target": "HOT-00360",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00360",
+          "position": [
+            -1.03,
+            -0.95,
+            1.062
+          ],
+          "label": {
+            "en": "Panoramic Sky Salon",
+            "ar": "الصالة البانورامية"
+          }
+        }
+      ],
+      "styleVariants": [
+        {
+          "id": "HOT-00365-style-signature",
+          "name": {
+            "en": "Signature Travertine",
+            "ar": "الترافرتين الكلاسيكي"
+          },
+          "subtitle": {
+            "en": "Warm Sand & Espresso",
+            "ar": "رملي دافئ وإسبرسو"
+          },
+          "palette": [
+            "#E6DEC8",
+            "#A67C52",
+            "#24201D"
+          ],
+          "tilePath": "FAC-00005/PLA-00065/HOT-00365"
+        },
+        {
+          "id": "HOT-00365-style-noir",
+          "name": {
+            "en": "Obsidian & Cognac",
+            "ar": "الأسود الفاخر والجلد"
+          },
+          "subtitle": {
+            "en": "Smoked Leather & Brass",
+            "ar": "جلد داكن ونحاس"
+          },
+          "palette": [
+            "#1F1D1B",
+            "#8C5A34",
+            "#C9A67E"
+          ],
+          "tilePath": "FAC-00002/PLA-00020/HOT-00082"
+        },
+        {
+          "id": "HOT-00365-style-ivory",
+          "name": {
+            "en": "Alabaster Minimal",
+            "ar": "الألاباستر العصري"
+          },
+          "subtitle": {
+            "en": "Sunlit Ivory & Oak",
+            "ar": "عاجي مشرق وبلوط"
+          },
+          "palette": [
+            "#FAF8F4",
+            "#D8CFC0",
+            "#9E8466"
+          ],
+          "tilePath": "FAC-00001/PLA-00058/HOT-00320"
+        }
+      ],
+      "furnitureItems": [
+        {
+          "id": "HOT-00365-furn-sofa",
+          "position": [
+            -0.311,
+            -0.34,
+            0.78
+          ],
+          "category": {
+            "en": "Seating",
+            "ar": "الجلوس"
+          },
+          "name": {
+            "en": "Modular Velvet Lounge Sofa",
+            "ar": "كنبة مخملية فاخرة مخصصة"
+          },
+          "brand": {
+            "en": "Minotti · Made in Italy",
+            "ar": "مينوتي · صناعة إيطالية"
+          },
+          "material": {
+            "en": "Cashmere-blend velvet & kiln-dried walnut plinth",
+            "ar": "مخمل ممزوج بالكشمير مع قاعدة من خشب الجوز المجفف"
+          },
+          "dimensions": {
+            "en": "340 × 112 × 76 cm",
+            "ar": "340 × 112 × 76 سم"
+          },
+          "colors": [
+            "#E6DEC8",
+            "#7A2E43",
+            "#2A2420"
+          ],
+          "priceAed": 94000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Deep architectural seating tailored specifically for this salon's proportions with stain-shield couture upholstery.",
+            "ar": "جلسة عميقة مفصّلة خصيصاً لمقاسات هذه الصالة بتنجيد فاخر مقاوم للبقع ومصمم للاستخدام اليومي الراقي."
+          }
+        },
+        {
+          "id": "HOT-00365-furn-table",
+          "position": [
+            -0.787,
+            -0.52,
+            -0.295
+          ],
+          "category": {
+            "en": "Centerpiece",
+            "ar": "طاولة الوسط"
+          },
+          "name": {
+            "en": "Sculpted Travertine & Brass Table",
+            "ar": "طاولة ترافرتين ونحاس مصقول"
+          },
+          "brand": {
+            "en": "Baxter · Como, Italy",
+            "ar": "باكستر · إيطاليا"
+          },
+          "material": {
+            "en": "Honed Roman Travertine top with hand-burnished bronze base",
+            "ar": "سطح ترافرتين روماني مصقول مع قاعدة من البرونز المعتّق يدوياً"
+          },
+          "dimensions": {
+            "en": "160 × 95 × 36 cm",
+            "ar": "160 × 95 × 36 سم"
+          },
+          "colors": [
+            "#DFD5C3",
+            "#A67C52",
+            "#161412"
+          ],
+          "priceAed": 42000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Monolithic low-profile table anchoring the reception salon with rounded bullnose edges.",
+            "ar": "طاولة منخفضة بتصميم نحتي متكامل وحواف ناعمة مصقولة تتوسط الصالة بتناغم تام."
+          }
+        },
+        {
+          "id": "HOT-00365-furn-console",
+          "position": [
+            0.278,
+            -0.22,
+            -0.793
+          ],
+          "category": {
+            "en": "Accent Piece",
+            "ar": "قطعة مميزة"
+          },
+          "name": {
+            "en": "Smoked Walnut & Gold Inlay Console",
+            "ar": "كونسول خشب الجوز المطعّم بالذهب"
+          },
+          "brand": {
+            "en": "Poliform · Bespoke Edition",
+            "ar": "بوليفورم · إصدار خاص"
+          },
+          "material": {
+            "en": "Smoked walnut veneer with brushed brass geometric inlay",
+            "ar": "خشب جوز مدخن مع تطعيمات هندسية من النحاس المصقول"
+          },
+          "dimensions": {
+            "en": "180 × 48 × 82 cm",
+            "ar": "180 × 48 × 82 سم"
+          },
+          "colors": [
+            "#3A281E",
+            "#C9A67E",
+            "#F5F1EA"
+          ],
+          "priceAed": 36500,
+          "includedInSale": true,
+          "detail": {
+            "en": "Handcrafted entry and gallery console paired with an architectural brass-framed mirror.",
+            "ar": "كونسول استقبال مصنوع يدوياً يتكامل مع مرآة بإطار نحاسي هندسي فريد."
+          }
+        },
+        {
+          "id": "HOT-00365-furn-chandelier",
+          "position": [
+            0.798,
+            0.52,
+            0.262
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الثريا والإضاءة"
+          },
+          "name": {
+            "en": "Warm Recessed & Brass Architectural Halo",
+            "ar": "إضاءة معمارية دافئة بإطار برونزي"
+          },
+          "brand": {
+            "en": "Flos Architectural",
+            "ar": "فلوس للإضاءة المعمارية"
+          },
+          "material": {
+            "en": "Brushed champagne bronze & optical alabaster diffuser",
+            "ar": "برونز شامبين مصقول مع ناشر ضوئي من الألاباستر"
+          },
+          "dimensions": {
+            "en": "Ø 120 × 28 cm",
+            "ar": "قطر 120 × ارتفاع 28 سم"
+          },
+          "colors": [
+            "#C9A67E",
+            "#FAF8F4",
+            "#24201D"
+          ],
+          "priceAed": 58000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Tunable 2400K–3000K architectural lighting integrated directly with the residence's smart scene keypad.",
+            "ar": "إضاءة معمارية قابلة لتعديل الدفء (2400K–3000K) ومرتبطة بنظام المنزل الذكي."
+          }
+        }
+      ],
+      "materialPins": [
+        {
+          "id": "HOT-00365-mat-travertine",
+          "position": [
+            -0.681,
+            -0.58,
+            0.457
+          ],
+          "category": {
+            "en": "Flooring",
+            "ar": "الأرضيات"
+          },
+          "title": {
+            "en": "Book-Matched Natural Marble",
+            "ar": "رخام طبيعي معرّق متناظر"
+          },
+          "material": {
+            "en": "Honed Crema Marfil & Travertine",
+            "ar": "ترافرتين ورخام طبيعي مصقول"
+          },
+          "detail": {
+            "en": "Large-format hand-selected slabs laid with micro-grout joints for seamless gallery reflections.",
+            "ar": "ألواح رخامية كبيرة منتقاة يدوياً بفواصل دقيقة تمنح انعكاساً معمارياً متصلاً في كامل المساحة."
+          },
+          "spec": {
+            "en": "24mm Honed Slab · Thermal-Cool",
+            "ar": "سماكة 24 مم · بارد الملمس"
+          }
+        },
+        {
+          "id": "HOT-00365-mat-lighting",
+          "position": [
+            -0.092,
+            0.62,
+            -0.815
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الإضاءة المعمارية"
+          },
+          "title": {
+            "en": "Recessed Warm Cove Lighting",
+            "ar": "إضاءة مخفية دافئة 2700K"
+          },
+          "material": {
+            "en": "2700K Dimmable Architectural LED",
+            "ar": "إضاءة LED معمارية قابلة للتعتيم"
+          },
+          "detail": {
+            "en": "Scene-programmable warm indirect ceiling coves designed for effortless Day-to-Evening ambiance.",
+            "ar": "إضاءة سقف مخفية مبرمجة بالمشاهد تتيح الانتقال السلس بين أجواء النهار والمساء بلمسة واحدة."
+          },
+          "spec": {
+            "en": "CRI 97+ · Lutron Smart Dimming",
+            "ar": "نقاء ألوان CRI 97+ · تحكم ذكي"
+          }
+        },
+        {
+          "id": "HOT-00365-mat-joinery",
+          "position": [
+            0.765,
+            0.08,
+            0.294
+          ],
+          "category": {
+            "en": "Craftsmanship",
+            "ar": "الأعمال الخشبية"
+          },
+          "title": {
+            "en": "Bespoke Dark Walnut Joinery",
+            "ar": "أعمال خشب الجوز الداكن المخصصة"
+          },
+          "material": {
+            "en": "Matte Smoked European Walnut",
+            "ar": "خشب جوز أوروبي مدخن مطفي"
+          },
+          "detail": {
+            "en": "Full-height acoustic wall paneling and solid timber portals finished in satin architectural lacquer.",
+            "ar": "كسوة جدارية عازلة للصوت وأبواب خشبية مصمتة بارتفاع كامل ومشطبة بطلاء معماري مطفي."
+          },
+          "spec": {
+            "en": "Acoustic Rated · Brass Hardware",
+            "ar": "عزل صوتي عالي · مقابض برونزية"
+          }
+        }
+      ]
+    },
+    {
+      "id": "HOT-00368",
+      "index": "05",
+      "name": {
+        "en": "Master Horizon Suite",
+        "ar": "جناح النوم الرئيسي"
+      },
+      "zone": {
+        "en": "Private Sanctuary",
+        "ar": "الجناح الخاص"
+      },
+      "story": {
+        "en": "A serene arrival framed by honed stone floors, concealed warm light, and quiet architectural proportion.",
+        "ar": "استقبال هادئ يجمع بين الرخام الطبيعي المصقول والإضاءة المخفية الدافئة بتوازن معماري متقن."
+      },
+      "facilitiesId": "FAC-00005",
+      "placeId": "PLA-00065",
+      "tileBase": "HOT-00368",
+      "preview": "HOT-00368",
+      "tilePath": "FAC-00005/PLA-00065/HOT-00368",
+      "maxLevel": 4,
+      "mapPos": {
+        "x": -0.05,
+        "y": -0.58
+      },
+      "hotspots": [
+        {
+          "id": "HOT-00368-to-HOT-00371-next",
+          "target": "HOT-00371",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00371",
+          "position": [
+            -1.359,
+            -0.95,
+            0.586
+          ],
+          "label": {
+            "en": "Marble Spa Bath",
+            "ar": "حمام السبا الرخامي"
+          }
+        },
+        {
+          "id": "HOT-00368-to-HOT-00365-prev",
+          "target": "HOT-00365",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00365",
+          "position": [
+            1.364,
+            -0.95,
+            0.574
+          ],
+          "label": {
+            "en": "Chef's Show Kitchen",
+            "ar": "مطبخ الضيافة"
+          }
+        }
+      ],
+      "styleVariants": [
+        {
+          "id": "HOT-00368-style-signature",
+          "name": {
+            "en": "Signature Travertine",
+            "ar": "الترافرتين الكلاسيكي"
+          },
+          "subtitle": {
+            "en": "Warm Sand & Espresso",
+            "ar": "رملي دافئ وإسبرسو"
+          },
+          "palette": [
+            "#E6DEC8",
+            "#A67C52",
+            "#24201D"
+          ],
+          "tilePath": "FAC-00005/PLA-00065/HOT-00368"
+        },
+        {
+          "id": "HOT-00368-style-noir",
+          "name": {
+            "en": "Obsidian & Cognac",
+            "ar": "الأسود الفاخر والجلد"
+          },
+          "subtitle": {
+            "en": "Smoked Leather & Brass",
+            "ar": "جلد داكن ونحاس"
+          },
+          "palette": [
+            "#1F1D1B",
+            "#8C5A34",
+            "#C9A67E"
+          ],
+          "tilePath": "FAC-00005/PLA-00065/HOT-00360"
+        },
+        {
+          "id": "HOT-00368-style-ivory",
+          "name": {
+            "en": "Alabaster Minimal",
+            "ar": "الألاباستر العصري"
+          },
+          "subtitle": {
+            "en": "Sunlit Ivory & Oak",
+            "ar": "عاجي مشرق وبلوط"
+          },
+          "palette": [
+            "#FAF8F4",
+            "#D8CFC0",
+            "#9E8466"
+          ],
+          "tilePath": "FAC-00004/PLA-00033/HOT-00150"
+        }
+      ],
+      "furnitureItems": [
+        {
+          "id": "HOT-00368-furn-sofa",
+          "position": [
+            -0.72,
+            -0.34,
+            0.433
+          ],
+          "category": {
+            "en": "Seating",
+            "ar": "الجلوس"
+          },
+          "name": {
+            "en": "Modular Velvet Lounge Sofa",
+            "ar": "كنبة مخملية فاخرة مخصصة"
+          },
+          "brand": {
+            "en": "Minotti · Made in Italy",
+            "ar": "مينوتي · صناعة إيطالية"
+          },
+          "material": {
+            "en": "Cashmere-blend velvet & kiln-dried walnut plinth",
+            "ar": "مخمل ممزوج بالكشمير مع قاعدة من خشب الجوز المجفف"
+          },
+          "dimensions": {
+            "en": "340 × 112 × 76 cm",
+            "ar": "340 × 112 × 76 سم"
+          },
+          "colors": [
+            "#E6DEC8",
+            "#7A2E43",
+            "#2A2420"
+          ],
+          "priceAed": 94000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Deep architectural seating tailored specifically for this salon's proportions with stain-shield couture upholstery.",
+            "ar": "جلسة عميقة مفصّلة خصيصاً لمقاسات هذه الصالة بتنجيد فاخر مقاوم للبقع ومصمم للاستخدام اليومي الراقي."
+          }
+        },
+        {
+          "id": "HOT-00368-furn-table",
+          "position": [
+            -0.448,
+            -0.52,
+            -0.711
+          ],
+          "category": {
+            "en": "Centerpiece",
+            "ar": "طاولة الوسط"
+          },
+          "name": {
+            "en": "Sculpted Travertine & Brass Table",
+            "ar": "طاولة ترافرتين ونحاس مصقول"
+          },
+          "brand": {
+            "en": "Baxter · Como, Italy",
+            "ar": "باكستر · إيطاليا"
+          },
+          "material": {
+            "en": "Honed Roman Travertine top with hand-burnished bronze base",
+            "ar": "سطح ترافرتين روماني مصقول مع قاعدة من البرونز المعتّق يدوياً"
+          },
+          "dimensions": {
+            "en": "160 × 95 × 36 cm",
+            "ar": "160 × 95 × 36 سم"
+          },
+          "colors": [
+            "#DFD5C3",
+            "#A67C52",
+            "#161412"
+          ],
+          "priceAed": 42000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Monolithic low-profile table anchoring the reception salon with rounded bullnose edges.",
+            "ar": "طاولة منخفضة بتصميم نحتي متكامل وحواف ناعمة مصقولة تتوسط الصالة بتناغم تام."
+          }
+        },
+        {
+          "id": "HOT-00368-furn-console",
+          "position": [
+            0.701,
+            -0.22,
+            -0.463
+          ],
+          "category": {
+            "en": "Accent Piece",
+            "ar": "قطعة مميزة"
+          },
+          "name": {
+            "en": "Smoked Walnut & Gold Inlay Console",
+            "ar": "كونسول خشب الجوز المطعّم بالذهب"
+          },
+          "brand": {
+            "en": "Poliform · Bespoke Edition",
+            "ar": "بوليفورم · إصدار خاص"
+          },
+          "material": {
+            "en": "Smoked walnut veneer with brushed brass geometric inlay",
+            "ar": "خشب جوز مدخن مع تطعيمات هندسية من النحاس المصقول"
+          },
+          "dimensions": {
+            "en": "180 × 48 × 82 cm",
+            "ar": "180 × 48 × 82 سم"
+          },
+          "colors": [
+            "#3A281E",
+            "#C9A67E",
+            "#F5F1EA"
+          ],
+          "priceAed": 36500,
+          "includedInSale": true,
+          "detail": {
+            "en": "Handcrafted entry and gallery console paired with an architectural brass-framed mirror.",
+            "ar": "كونسول استقبال مصنوع يدوياً يتكامل مع مرآة بإطار نحاسي هندسي فريد."
+          }
+        },
+        {
+          "id": "HOT-00368-furn-chandelier",
+          "position": [
+            0.477,
+            0.52,
+            0.691
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الثريا والإضاءة"
+          },
+          "name": {
+            "en": "Warm Recessed & Brass Architectural Halo",
+            "ar": "إضاءة معمارية دافئة بإطار برونزي"
+          },
+          "brand": {
+            "en": "Flos Architectural",
+            "ar": "فلوس للإضاءة المعمارية"
+          },
+          "material": {
+            "en": "Brushed champagne bronze & optical alabaster diffuser",
+            "ar": "برونز شامبين مصقول مع ناشر ضوئي من الألاباستر"
+          },
+          "dimensions": {
+            "en": "Ø 120 × 28 cm",
+            "ar": "قطر 120 × ارتفاع 28 سم"
+          },
+          "colors": [
+            "#C9A67E",
+            "#FAF8F4",
+            "#24201D"
+          ],
+          "priceAed": 58000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Tunable 2400K–3000K architectural lighting integrated directly with the residence's smart scene keypad.",
+            "ar": "إضاءة معمارية قابلة لتعديل الدفء (2400K–3000K) ومرتبطة بنظام المنزل الذكي."
+          }
+        }
+      ],
+      "materialPins": [
+        {
+          "id": "HOT-00368-mat-travertine",
+          "position": [
+            -0.793,
+            -0.58,
+            -0.21
+          ],
+          "category": {
+            "en": "Flooring",
+            "ar": "الأرضيات"
+          },
+          "title": {
+            "en": "Book-Matched Natural Marble",
+            "ar": "رخام طبيعي معرّق متناظر"
+          },
+          "material": {
+            "en": "Honed Crema Marfil & Travertine",
+            "ar": "ترافرتين ورخام طبيعي مصقول"
+          },
+          "detail": {
+            "en": "Large-format hand-selected slabs laid with micro-grout joints for seamless gallery reflections.",
+            "ar": "ألواح رخامية كبيرة منتقاة يدوياً بفواصل دقيقة تمنح انعكاساً معمارياً متصلاً في كامل المساحة."
+          },
+          "spec": {
+            "en": "24mm Honed Slab · Thermal-Cool",
+            "ar": "سماكة 24 مم · بارد الملمس"
+          }
+        },
+        {
+          "id": "HOT-00368-mat-lighting",
+          "position": [
+            0.551,
+            0.62,
+            -0.607
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الإضاءة المعمارية"
+          },
+          "title": {
+            "en": "Recessed Warm Cove Lighting",
+            "ar": "إضاءة مخفية دافئة 2700K"
+          },
+          "material": {
+            "en": "2700K Dimmable Architectural LED",
+            "ar": "إضاءة LED معمارية قابلة للتعتيم"
+          },
+          "detail": {
+            "en": "Scene-programmable warm indirect ceiling coves designed for effortless Day-to-Evening ambiance.",
+            "ar": "إضاءة سقف مخفية مبرمجة بالمشاهد تتيح الانتقال السلس بين أجواء النهار والمساء بلمسة واحدة."
+          },
+          "spec": {
+            "en": "CRI 97+ · Lutron Smart Dimming",
+            "ar": "نقاء ألوان CRI 97+ · تحكم ذكي"
+          }
+        },
+        {
+          "id": "HOT-00368-mat-joinery",
+          "position": [
+            0.284,
+            0.08,
+            0.769
+          ],
+          "category": {
+            "en": "Craftsmanship",
+            "ar": "الأعمال الخشبية"
+          },
+          "title": {
+            "en": "Bespoke Dark Walnut Joinery",
+            "ar": "أعمال خشب الجوز الداكن المخصصة"
+          },
+          "material": {
+            "en": "Matte Smoked European Walnut",
+            "ar": "خشب جوز أوروبي مدخن مطفي"
+          },
+          "detail": {
+            "en": "Full-height acoustic wall paneling and solid timber portals finished in satin architectural lacquer.",
+            "ar": "كسوة جدارية عازلة للصوت وأبواب خشبية مصمتة بارتفاع كامل ومشطبة بطلاء معماري مطفي."
+          },
+          "spec": {
+            "en": "Acoustic Rated · Brass Hardware",
+            "ar": "عزل صوتي عالي · مقابض برونزية"
+          }
+        }
+      ]
+    },
+    {
+      "id": "HOT-00371",
+      "index": "06",
+      "name": {
+        "en": "Marble Spa Bath",
+        "ar": "حمام السبا الرخامي"
+      },
+      "zone": {
+        "en": "Private Sanctuary",
+        "ar": "الجناح الخاص"
+      },
+      "story": {
+        "en": "Generous living volume designed for effortless hosting, acoustic serenity, and natural daylight flow.",
+        "ar": "مساحة معيشة رحبة صُممت للضيافة الراقية مع هدوء صوتي وانسيابية طبيعية للضوء."
+      },
+      "facilitiesId": "FAC-00005",
+      "placeId": "PLA-00065",
+      "tileBase": "HOT-00371",
+      "preview": "HOT-00371",
+      "tilePath": "FAC-00005/PLA-00065/HOT-00371",
+      "maxLevel": 4,
+      "mapPos": {
+        "x": -0.56,
+        "y": -0.36
+      },
+      "hotspots": [
+        {
+          "id": "HOT-00371-to-HOT-00368-prev",
+          "target": "HOT-00368",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00368",
+          "position": [
+            1.359,
+            -0.95,
+            -0.586
+          ],
+          "label": {
+            "en": "Master Horizon Suite",
+            "ar": "جناح النوم الرئيسي"
+          }
+        },
+        {
+          "id": "HOT-00371-to-HOT-00359-origin",
+          "target": "HOT-00359",
+          "targetTilePath": "FAC-00005/PLA-00065/HOT-00359",
+          "position": [
+            -0.069,
+            -0.95,
+            1.478
+          ],
+          "label": {
+            "en": "Sky Entry Gallery",
+            "ar": "بهو البنتهاوس"
+          }
+        }
+      ],
+      "styleVariants": [
+        {
+          "id": "HOT-00371-style-signature",
+          "name": {
+            "en": "Signature Travertine",
+            "ar": "الترافرتين الكلاسيكي"
+          },
+          "subtitle": {
+            "en": "Warm Sand & Espresso",
+            "ar": "رملي دافئ وإسبرسو"
+          },
+          "palette": [
+            "#E6DEC8",
+            "#A67C52",
+            "#24201D"
+          ],
+          "tilePath": "FAC-00005/PLA-00065/HOT-00371"
+        },
+        {
+          "id": "HOT-00371-style-noir",
+          "name": {
+            "en": "Obsidian & Cognac",
+            "ar": "الأسود الفاخر والجلد"
+          },
+          "subtitle": {
+            "en": "Smoked Leather & Brass",
+            "ar": "جلد داكن ونحاس"
+          },
+          "palette": [
+            "#1F1D1B",
+            "#8C5A34",
+            "#C9A67E"
+          ],
+          "tilePath": "FAC-00001/PLA-00058/HOT-00320"
+        },
+        {
+          "id": "HOT-00371-style-ivory",
+          "name": {
+            "en": "Alabaster Minimal",
+            "ar": "الألاباستر العصري"
+          },
+          "subtitle": {
+            "en": "Sunlit Ivory & Oak",
+            "ar": "عاجي مشرق وبلوط"
+          },
+          "palette": [
+            "#FAF8F4",
+            "#D8CFC0",
+            "#9E8466"
+          ],
+          "tilePath": "FAC-00006/PLA-00049/HOT-00254"
+        }
+      ],
+      "furnitureItems": [
+        {
+          "id": "HOT-00371-furn-sofa",
+          "position": [
+            -0.835,
+            -0.34,
+            -0.091
+          ],
+          "category": {
+            "en": "Seating",
+            "ar": "الجلوس"
+          },
+          "name": {
+            "en": "Modular Velvet Lounge Sofa",
+            "ar": "كنبة مخملية فاخرة مخصصة"
+          },
+          "brand": {
+            "en": "Minotti · Made in Italy",
+            "ar": "مينوتي · صناعة إيطالية"
+          },
+          "material": {
+            "en": "Cashmere-blend velvet & kiln-dried walnut plinth",
+            "ar": "مخمل ممزوج بالكشمير مع قاعدة من خشب الجوز المجفف"
+          },
+          "dimensions": {
+            "en": "340 × 112 × 76 cm",
+            "ar": "340 × 112 × 76 سم"
+          },
+          "colors": [
+            "#E6DEC8",
+            "#7A2E43",
+            "#2A2420"
+          ],
+          "priceAed": 94000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Deep architectural seating tailored specifically for this salon's proportions with stain-shield couture upholstery.",
+            "ar": "جلسة عميقة مفصّلة خصيصاً لمقاسات هذه الصالة بتنجيد فاخر مقاوم للبقع ومصمم للاستخدام اليومي الراقي."
+          }
+        },
+        {
+          "id": "HOT-00371-furn-table",
+          "position": [
+            0.073,
+            -0.52,
+            -0.837
+          ],
+          "category": {
+            "en": "Centerpiece",
+            "ar": "طاولة الوسط"
+          },
+          "name": {
+            "en": "Sculpted Travertine & Brass Table",
+            "ar": "طاولة ترافرتين ونحاس مصقول"
+          },
+          "brand": {
+            "en": "Baxter · Como, Italy",
+            "ar": "باكستر · إيطاليا"
+          },
+          "material": {
+            "en": "Honed Roman Travertine top with hand-burnished bronze base",
+            "ar": "سطح ترافرتين روماني مصقول مع قاعدة من البرونز المعتّق يدوياً"
+          },
+          "dimensions": {
+            "en": "160 × 95 × 36 cm",
+            "ar": "160 × 95 × 36 سم"
+          },
+          "colors": [
+            "#DFD5C3",
+            "#A67C52",
+            "#161412"
+          ],
+          "priceAed": 42000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Monolithic low-profile table anchoring the reception salon with rounded bullnose edges.",
+            "ar": "طاولة منخفضة بتصميم نحتي متكامل وحواف ناعمة مصقولة تتوسط الصالة بتناغم تام."
+          }
+        },
+        {
+          "id": "HOT-00371-furn-console",
+          "position": [
+            0.838,
+            -0.22,
+            0.056
+          ],
+          "category": {
+            "en": "Accent Piece",
+            "ar": "قطعة مميزة"
+          },
+          "name": {
+            "en": "Smoked Walnut & Gold Inlay Console",
+            "ar": "كونسول خشب الجوز المطعّم بالذهب"
+          },
+          "brand": {
+            "en": "Poliform · Bespoke Edition",
+            "ar": "بوليفورم · إصدار خاص"
+          },
+          "material": {
+            "en": "Smoked walnut veneer with brushed brass geometric inlay",
+            "ar": "خشب جوز مدخن مع تطعيمات هندسية من النحاس المصقول"
+          },
+          "dimensions": {
+            "en": "180 × 48 × 82 cm",
+            "ar": "180 × 48 × 82 سم"
+          },
+          "colors": [
+            "#3A281E",
+            "#C9A67E",
+            "#F5F1EA"
+          ],
+          "priceAed": 36500,
+          "includedInSale": true,
+          "detail": {
+            "en": "Handcrafted entry and gallery console paired with an architectural brass-framed mirror.",
+            "ar": "كونسول استقبال مصنوع يدوياً يتكامل مع مرآة بإطار نحاسي هندسي فريد."
+          }
+        },
+        {
+          "id": "HOT-00371-furn-chandelier",
+          "position": [
+            -0.039,
+            0.52,
+            0.839
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الثريا والإضاءة"
+          },
+          "name": {
+            "en": "Warm Recessed & Brass Architectural Halo",
+            "ar": "إضاءة معمارية دافئة بإطار برونزي"
+          },
+          "brand": {
+            "en": "Flos Architectural",
+            "ar": "فلوس للإضاءة المعمارية"
+          },
+          "material": {
+            "en": "Brushed champagne bronze & optical alabaster diffuser",
+            "ar": "برونز شامبين مصقول مع ناشر ضوئي من الألاباستر"
+          },
+          "dimensions": {
+            "en": "Ø 120 × 28 cm",
+            "ar": "قطر 120 × ارتفاع 28 سم"
+          },
+          "colors": [
+            "#C9A67E",
+            "#FAF8F4",
+            "#24201D"
+          ],
+          "priceAed": 58000,
+          "includedInSale": true,
+          "detail": {
+            "en": "Tunable 2400K–3000K architectural lighting integrated directly with the residence's smart scene keypad.",
+            "ar": "إضاءة معمارية قابلة لتعديل الدفء (2400K–3000K) ومرتبطة بنظام المنزل الذكي."
+          }
+        }
+      ],
+      "materialPins": [
+        {
+          "id": "HOT-00371-mat-travertine",
+          "position": [
+            -0.366,
+            -0.58,
+            -0.734
+          ],
+          "category": {
+            "en": "Flooring",
+            "ar": "الأرضيات"
+          },
+          "title": {
+            "en": "Book-Matched Natural Marble",
+            "ar": "رخام طبيعي معرّق متناظر"
+          },
+          "material": {
+            "en": "Honed Crema Marfil & Travertine",
+            "ar": "ترافرتين ورخام طبيعي مصقول"
+          },
+          "detail": {
+            "en": "Large-format hand-selected slabs laid with micro-grout joints for seamless gallery reflections.",
+            "ar": "ألواح رخامية كبيرة منتقاة يدوياً بفواصل دقيقة تمنح انعكاساً معمارياً متصلاً في كامل المساحة."
+          },
+          "spec": {
+            "en": "24mm Honed Slab · Thermal-Cool",
+            "ar": "سماكة 24 مم · بارد الملمس"
+          }
+        },
+        {
+          "id": "HOT-00371-mat-lighting",
+          "position": [
+            0.82,
+            0.62,
+            0.014
+          ],
+          "category": {
+            "en": "Lighting",
+            "ar": "الإضاءة المعمارية"
+          },
+          "title": {
+            "en": "Recessed Warm Cove Lighting",
+            "ar": "إضاءة مخفية دافئة 2700K"
+          },
+          "material": {
+            "en": "2700K Dimmable Architectural LED",
+            "ar": "إضاءة LED معمارية قابلة للتعتيم"
+          },
+          "detail": {
+            "en": "Scene-programmable warm indirect ceiling coves designed for effortless Day-to-Evening ambiance.",
+            "ar": "إضاءة سقف مخفية مبرمجة بالمشاهد تتيح الانتقال السلس بين أجواء النهار والمساء بلمسة واحدة."
+          },
+          "spec": {
+            "en": "CRI 97+ · Lutron Smart Dimming",
+            "ar": "نقاء ألوان CRI 97+ · تحكم ذكي"
+          }
+        },
+        {
+          "id": "HOT-00371-mat-joinery",
+          "position": [
+            -0.39,
+            0.08,
+            0.721
+          ],
+          "category": {
+            "en": "Craftsmanship",
+            "ar": "الأعمال الخشبية"
+          },
+          "title": {
+            "en": "Bespoke Dark Walnut Joinery",
+            "ar": "أعمال خشب الجوز الداكن المخصصة"
+          },
+          "material": {
+            "en": "Matte Smoked European Walnut",
+            "ar": "خشب جوز أوروبي مدخن مطفي"
+          },
+          "detail": {
+            "en": "Full-height acoustic wall paneling and solid timber portals finished in satin architectural lacquer.",
+            "ar": "كسوة جدارية عازلة للصوت وأبواب خشبية مصمتة بارتفاع كامل ومشطبة بطلاء معماري مطفي."
+          },
+          "spec": {
+            "en": "Acoustic Rated · Brass Hardware",
+            "ar": "عزل صوتي عالي · مقابض برونزية"
+          }
+        }
+      ]
+    }
+  ]
+}

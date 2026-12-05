@@ -166,12 +166,9 @@ export default function Footer() {
 
   const navLinks = [
     { label: t.nav.home, href: "/#residences" },
-    { label: t.nav.collection, href: "/#collection" },
+    { label: t.nav.collection, href: "/properties" },
     { label: t.nav.advisory, href: "/#philosophy" },
-    {
-      label: t.nav.spatial,
-      href: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
-    },
+    { label: isArabic ? "مقارنة المساكن" : "Compare Residences", href: "/compare" },
   ];
 
   const marqueeItems = isArabic
@@ -302,7 +299,7 @@ export default function Footer() {
           <div className="flex items-center gap-6 shrink-0">
             <Magnetic strength={0.35}>
               <Link
-                href="http://localhost:3002/realViewWeb/FAC-00005/PLA-00044"
+                href="/tour/1"
                 className="group relative flex h-36 w-36 md:h-40 md:w-40 flex-col items-center justify-center rounded-full border border-bronze/55 bg-espresso-soft/75 text-center transition-all duration-500 hover:border-bronze hover:bg-bronze shadow-[0_24px_60px_-20px_rgba(166,124,82,0.45)]"
               >
                 {/* Scroll-Driven Precision 360° Orbital Ring */}

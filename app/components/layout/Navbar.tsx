@@ -189,9 +189,9 @@ export default function Navbar({ initialSurface = "dark" }: NavbarProps) {
 
   const desktopNavItems = [
     { label: t.nav.home, href: "/#residences" },
-    { label: t.nav.collection, href: "/#collection" },
+    { label: t.nav.collection, href: "/properties" },
     { label: t.nav.advisory, href: "/#philosophy" },
-    { label: t.nav.contact, href: "/#contact" },
+    { label: isArabic ? "المقارنة" : "Compare", href: "/compare" },
   ];
 
   const atelierItems = [
@@ -204,7 +204,7 @@ export default function Navbar({ initialSurface = "dark" }: NavbarProps) {
     {
       index: "02",
       label: t.nav.collection,
-      href: "/#collection",
+      href: "/properties",
       propertyIdx: 1,
     },
     {
@@ -215,8 +215,8 @@ export default function Navbar({ initialSurface = "dark" }: NavbarProps) {
     },
     {
       index: "04",
-      label: t.nav.spatial,
-      href: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+      label: isArabic ? "استوديو المقارنة" : "Compare Studio",
+      href: "/compare",
       propertyIdx: 3,
     },
     {
@@ -313,7 +313,7 @@ export default function Navbar({ initialSurface = "dark" }: NavbarProps) {
               {!menuOpen && (
                 <Magnetic strength={0.24} className="hidden md:inline-flex">
                   <Link
-                    href="http://localhost:3002/realViewWeb/FAC-00005/PLA-00044"
+                    href="/tour/1"
                     className={`group inline-flex shrink-0 whitespace-nowrap items-center gap-2 rounded-full px-5 py-2.5 text-xs font-semibold transition-all duration-300 ${
                       isArabic
                         ? "tracking-normal"

@@ -581,7 +581,7 @@ export default function FeaturedProperties() {
                         </span>
                       </div>
 
-                      <div className="flex items-center gap-2">
+                      <div className="flex flex-wrap items-center gap-2">
                         <button
                           type="button"
                           onClick={() => toggleFavorite(prop.id)}
@@ -615,7 +615,7 @@ export default function FeaturedProperties() {
 
                         <Link
                           href={prop.tourUrl}
-                          className={`group/tour inline-flex items-center gap-1.5 rounded-full border border-bronze/65 bg-travertine px-4 py-1.5 text-[11px] font-medium text-espresso transition-all duration-300 hover:bg-bronze hover:border-bronze hover:text-travertine whitespace-nowrap ${
+                          className={`group/tour inline-flex items-center gap-1.5 rounded-full border border-bronze/65 bg-travertine px-3.5 sm:px-4 py-1.5 text-[11px] font-medium text-espresso transition-all duration-300 hover:bg-bronze hover:border-bronze hover:text-travertine whitespace-nowrap ${
                             isArabic
                               ? "tracking-normal text-xs"
                               : "tracking-[0.14em] uppercase"
@@ -627,7 +627,7 @@ export default function FeaturedProperties() {
 
                         <Link
                           href={`/property/${prop.id}`}
-                          className={`inline-flex items-center gap-1.5 rounded-full bg-espresso px-5 py-1.5 text-[11px] font-medium text-travertine transition-all duration-300 hover:bg-bronze whitespace-nowrap ${
+                          className={`inline-flex items-center gap-1.5 rounded-full bg-espresso px-4 sm:px-5 py-1.5 text-[11px] font-medium text-travertine transition-all duration-300 hover:bg-bronze whitespace-nowrap ${
                             isArabic
                               ? "tracking-normal text-xs"
                               : "tracking-[0.14em] uppercase"

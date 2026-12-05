@@ -29,6 +29,34 @@ import {
   VideoCamera,
   CalendarBlank,
   Images,
+  Compass,
+  ArrowsOut,
+  ArrowsIn,
+  Play,
+  Pause,
+  Info,
+  Eye,
+  EyeSlash,
+  ArrowLeft,
+  NavigationArrow,
+  SlidersHorizontal,
+  PlusCircle,
+  Trash,
+  FloppyDisk,
+  FolderOpen,
+  ArrowCounterClockwise,
+  CursorClick,
+  Copy,
+  SunHorizon,
+  FilmSlate,
+  Ruler,
+  UsersThree,
+  Diamond,
+  Crosshair,
+  Broadcast,
+  Armchair,
+  Palette,
+  Question,
   type IconProps as PhosphorIconProps,
 } from "@phosphor-icons/react";
 
@@ -156,4 +184,116 @@ export function ArchCalendarIcon({ className = "h-4 w-4", ...props }: ArchIconPr
 
 export function ArchGalleryIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
   return <Images weight="light" className={className} {...props} />;
+}
+
+export function ArchCompassIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Compass weight="light" className={className} {...props} />;
+}
+
+export function ArchFullscreenIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <ArrowsOut weight="light" className={className} {...props} />;
+}
+
+export function ArchExitFullscreenIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <ArrowsIn weight="light" className={className} {...props} />;
+}
+
+export function ArchPlayIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Play weight="light" className={className} {...props} />;
+}
+
+export function ArchPauseIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Pause weight="light" className={className} {...props} />;
+}
+
+export function ArchInfoIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Info weight="light" className={className} {...props} />;
+}
+
+export function ArchEyeIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Eye weight="light" className={className} {...props} />;
+}
+
+export function ArchEyeSlashIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <EyeSlash weight="light" className={className} {...props} />;
+}
+
+export function ArchArrowLeft({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <ArrowLeft weight="light" className={className} {...props} />;
+}
+
+export function ArchNavigationIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <NavigationArrow weight="light" className={className} {...props} />;
+}
+
+export function ArchSlidersIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <SlidersHorizontal weight="light" className={className} {...props} />;
+}
+
+export function ArchAddPinIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <PlusCircle weight="light" className={className} {...props} />;
+}
+
+export function ArchTrashIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Trash weight="light" className={className} {...props} />;
+}
+
+export function ArchSaveIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <FloppyDisk weight="light" className={className} {...props} />;
+}
+
+export function ArchFolderIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <FolderOpen weight="light" className={className} {...props} />;
+}
+
+export function ArchResetIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <ArrowCounterClockwise weight="light" className={className} {...props} />;
+}
+
+export function ArchCursorPinIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <CursorClick weight="light" className={className} {...props} />;
+}
+
+export function ArchCopyIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Copy weight="light" className={className} {...props} />;
+}
+
+export function ArchAtmosphereIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <SunHorizon weight="light" className={className} {...props} />;
+}
+
+export function ArchDirectorIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <FilmSlate weight="light" className={className} {...props} />;
+}
+
+export function ArchRulerIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Ruler weight="light" className={className} {...props} />;
+}
+
+export function ArchCoBrowseIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <UsersThree weight="light" className={className} {...props} />;
+}
+
+export function ArchMaterialPinIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Diamond weight="light" className={className} {...props} />;
+}
+
+export function ArchLaserIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Crosshair weight="light" className={className} {...props} />;
+}
+
+export function ArchBroadcastIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Broadcast weight="light" className={className} {...props} />;
+}
+
+export function ArchFurnitureIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Armchair weight="light" className={className} {...props} />;
+}
+
+export function ArchPaletteIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Palette weight="light" className={className} {...props} />;
+}
+
+export function ArchHelpIcon({ className = "h-4 w-4", ...props }: ArchIconProps) {
+  return <Question weight="light" className={className} {...props} />;
 }

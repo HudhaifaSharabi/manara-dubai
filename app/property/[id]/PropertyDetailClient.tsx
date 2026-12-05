@@ -9,6 +9,7 @@ import PropertyTour360 from "./PropertyTour360";
 import PropertyInvestmentCalculator from "./PropertyInvestmentCalculator";
 import ArtisticPropertyCard from "../../components/ArtisticPropertyCard";
 import CompareTray from "../../components/ui/CompareTray";
+import DubaiInteractiveMap from "../../properties/DubaiInteractiveMap";
 import { useLanguage } from "../../context/LanguageContext";
 import {
   CURRENCY_LIST,
@@ -239,7 +240,7 @@ export default function PropertyDetailClient({
                 </p>
               </div>
 
-              <div className="min-w-[270px] rounded-2xl border border-espresso/10 bg-alabaster p-6 shadow-[0_24px_60px_-34px_rgba(22,20,18,0.18)]">
+              <div className="w-full sm:w-auto sm:min-w-[270px] rounded-2xl border border-espresso/10 bg-alabaster p-6 shadow-[0_24px_60px_-34px_rgba(22,20,18,0.18)]">
                 <div className="flex items-center justify-between gap-3">
                   <p
                     className={`text-[11px] font-medium text-stone ${
@@ -356,8 +357,8 @@ export default function PropertyDetailClient({
 
               {mediaMode === "360" ? (
                 <PropertyTour360
+                  propertyId={property.id}
                   title={title}
-                  images={gallery}
                   tourUrl={property.tourUrl}
                 />
               ) : (
@@ -444,28 +445,38 @@ export default function PropertyDetailClient({
                   </div>
                 </section>
 
-                {/* Location Banner */}
+                {/* Real Live Google Map of the Residence Enclave */}
                 <section className="rounded-2xl border border-espresso/10 bg-alabaster p-7 md:p-9">
-                  <h3 className="font-editorial text-3xl font-normal text-espresso">
-                    {t.property.locationHeading}
-                  </h3>
-                  <div className="mt-5 overflow-hidden rounded-2xl border border-espresso/10 bg-gradient-to-br from-sand-soft via-travertine to-sand p-6">
-                    <div className="flex flex-wrap items-center justify-between gap-4">
-                      <div className="flex items-center gap-2.5 text-sm text-espresso">
+                  <div className="flex flex-wrap items-center justify-between gap-4">
+                    <div>
+                      <h3 className="font-editorial text-3xl font-normal text-espresso">
+                        {t.property.locationHeading}
+                      </h3>
+                      <p className="mt-1.5 flex items-center gap-2 text-sm text-umber">
                         <ArchPinIcon className="h-4 w-4 text-bronze shrink-0" />
                         <span>
                           {location} — {t.property.locationSuffix}
                         </span>
-                      </div>
-                      <a
-                        href={buildWhatsAppHref()}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="rounded-full border border-espresso/20 bg-alabaster px-4 py-2 text-xs font-medium text-espresso transition hover:border-bronze hover:text-bronze"
-                      >
-                        {t.property.openMap}
-                      </a>
+                      </p>
                     </div>
+                    <a
+                      href={buildWhatsAppHref()}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-full border border-espresso/20 bg-travertine px-4 py-2 text-xs font-medium text-espresso transition hover:border-bronze hover:text-bronze"
+                    >
+                      {t.property.openMap}
+                    </a>
+                  </div>
+
+                  <div className="mt-5 h-[420px] w-full overflow-hidden">
+                    <DubaiInteractiveMap
+                      items={[property]}
+                      hoveredId={property.id}
+                      selectedId={property.id}
+                      onHover={() => {}}
+                      onSelect={() => {}}
+                    />
                   </div>
                 </section>
               </div>
@@ -605,7 +616,7 @@ export default function PropertyDetailClient({
                   </h2>
                 </div>
                 <Link
-                  href="/#collection"
+                  href="/properties"
                   className="text-xs font-semibold uppercase tracking-[0.16em] text-espresso underline underline-offset-4 transition hover:text-bronze"
                 >
                   {isArabic ? "عرض كامل المجموعة" : "View Full Collection"}

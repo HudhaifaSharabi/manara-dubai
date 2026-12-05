@@ -71,7 +71,7 @@ export const properties: Property[] = [
     areaSqFt: 21500,
     status: { en: "Off-Market", ar: "خارج السوق" },
     tag: { en: "Trophy Asset", ar: "أصل نادر" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/1",
     image: "/featured-properties/ai-generated-modern-styled-entryway.jpg",
     gallery: [
       "/featured-properties/ai-generated-modern-styled-entryway.jpg",
@@ -161,7 +161,7 @@ export const properties: Property[] = [
     areaSqFt: 6850,
     status: { en: "Exclusive", ar: "حصري" },
     tag: { en: "Full Floor", ar: "طابق كامل" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/2",
     image:
       "/featured-properties/3d-room-interior-with-classic-design-furniture.jpg",
     gallery: [
@@ -252,7 +252,7 @@ export const properties: Property[] = [
     areaSqFt: 14800,
     status: { en: "Exclusive", ar: "حصري" },
     tag: { en: "Golf Views", ar: "إطلالة جولف" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/3",
     image: "/featured-properties/2.jpg",
     gallery: [
       "/featured-properties/2.jpg",
@@ -342,7 +342,7 @@ export const properties: Property[] = [
     areaSqFt: 11400,
     status: { en: "Private Sale", ar: "بيع خاص" },
     tag: { en: "Beachfront", ar: "واجهة بحرية" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/4",
     image: "/featured-properties/5.jpg",
     gallery: [
       "/featured-properties/5.jpg",
@@ -432,7 +432,7 @@ export const properties: Property[] = [
     areaSqFt: 4350,
     status: { en: "Private Sale", ar: "بيع خاص" },
     tag: { en: "Turnkey", ar: "مفروش بالكامل" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/5",
     image: "/featured-properties/3.jpg",
     gallery: [
       "/featured-properties/3.jpg",
@@ -522,7 +522,7 @@ export const properties: Property[] = [
     areaSqFt: 13200,
     status: { en: "Off-Plan 2027", ar: "على الخارطة 2027" },
     tag: { en: "Yacht Berth", ar: "مرسى يخت" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/6",
     image: "/featured-properties/4.jpg",
     gallery: [
       "/featured-properties/4.jpg",
@@ -612,7 +612,7 @@ export const properties: Property[] = [
     areaSqFt: 5400,
     status: { en: "Private Sale", ar: "بيع خاص" },
     tag: { en: "Marina Views", ar: "إطلالة المارينا" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/7",
     image: "/featured-properties/ai-generated-modern-styled-entryway.jpg",
     gallery: [
       "/featured-properties/ai-generated-modern-styled-entryway.jpg",
@@ -686,7 +686,7 @@ export const properties: Property[] = [
     areaSqFt: 3820,
     status: { en: "Off-Plan 2026", ar: "على الخارطة 2026" },
     tag: { en: "Canal Front", ar: "واجهة القناة" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/8",
     image: "/featured-properties/2.jpg",
     gallery: [
       "/featured-properties/2.jpg",
@@ -760,7 +760,7 @@ export const properties: Property[] = [
     areaSqFt: 12900,
     status: { en: "Exclusive", ar: "حصري" },
     tag: { en: "Crystal Lagoon", ar: "البحيرة الكريستالية" },
-    tourUrl: "http://localhost:3002/realViewWeb/FAC-00005/PLA-00044",
+    tourUrl: "/tour/9",
     image: "/featured-properties/3d-room-interior-with-classic-design-furniture.jpg",
     gallery: [
       "/featured-properties/3d-room-interior-with-classic-design-furniture.jpg",
