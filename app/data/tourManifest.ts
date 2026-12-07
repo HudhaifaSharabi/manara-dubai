@@ -212,15 +212,6 @@ const DEFAULT_FURNITURE_ITEMS: TourFurnitureItem[] = [
   },
 ];
 
-// Curated real alternate tile folders from /public/tiles for instant furniture/color style switching
-const ALTERNATE_STYLE_TILES = [
-  "FAC-00005/PLA-00044/HOT-00221",
-  "FAC-00004/PLA-00033/HOT-00150",
-  "FAC-00005/PLA-00065/HOT-00360",
-  "FAC-00004/PLA-00039/HOT-00190",
-  "FAC-00005/PLA-00043/HOT-00216",
-];
-
 const DEFAULT_ROOM_STORIES: LocalizedText[] = [
   {
     en: "A serene arrival framed by honed stone floors, concealed warm light, and quiet architectural proportion.",
@@ -294,14 +285,6 @@ function buildWalkthroughTour(
     }
 
     const primaryTilePath = `${facilitiesId}/${placeId}/${seed.hotId}`;
-    const altTileA =
-      ALTERNATE_STYLE_TILES[idx % ALTERNATE_STYLE_TILES.length] === primaryTilePath
-        ? ALTERNATE_STYLE_TILES[(idx + 1) % ALTERNATE_STYLE_TILES.length]
-        : ALTERNATE_STYLE_TILES[idx % ALTERNATE_STYLE_TILES.length];
-    const altTileB =
-      ALTERNATE_STYLE_TILES[(idx + 2) % ALTERNATE_STYLE_TILES.length] === primaryTilePath
-        ? ALTERNATE_STYLE_TILES[(idx + 3) % ALTERNATE_STYLE_TILES.length]
-        : ALTERNATE_STYLE_TILES[(idx + 2) % ALTERNATE_STYLE_TILES.length];
 
     return {
       id: seed.hotId,
@@ -317,29 +300,7 @@ function buildWalkthroughTour(
       maxLevel: seed.maxLevel ?? 4,
       mapPos: seed.mapPos,
       hotspots,
-      styleVariants: [
-        {
-          id: `${seed.hotId}-style-signature`,
-          name: { en: "Signature Travertine", ar: "الترافرتين الكلاسيكي" },
-          subtitle: { en: "Warm Sand & Espresso", ar: "رملي دافئ وإسبرسو" },
-          palette: ["#E6DEC8", "#A67C52", "#24201D"],
-          tilePath: primaryTilePath,
-        },
-        {
-          id: `${seed.hotId}-style-noir`,
-          name: { en: "Obsidian & Cognac", ar: "الأسود الفاخر والجلد" },
-          subtitle: { en: "Smoked Leather & Brass", ar: "جلد داكن ونحاس" },
-          palette: ["#1F1D1B", "#8C5A34", "#C9A67E"],
-          tilePath: altTileA,
-        },
-        {
-          id: `${seed.hotId}-style-ivory`,
-          name: { en: "Alabaster Minimal", ar: "الألاباستر العصري" },
-          subtitle: { en: "Sunlit Ivory & Oak", ar: "عاجي مشرق وبلوط" },
-          palette: ["#FAF8F4", "#D8CFC0", "#9E8466"],
-          tilePath: altTileB,
-        },
-      ],
+      styleVariants: [],
       furnitureItems: DEFAULT_FURNITURE_ITEMS.map((item, fIdx) => {
         const theta = idx * 0.65 + fIdx * 1.55;
         return {

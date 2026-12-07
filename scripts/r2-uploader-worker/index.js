@@ -1,6 +1,6 @@
 // Temporary bulk-upload Worker: PUT /<object-key> with header "x-upload-secret".
 // Deploy with Wrangler, upload, then delete: `npx wrangler delete --name manara-r2-uploader`.
-export default {
+const worker = {
   async fetch(request, env) {
     if (!env.UPLOAD_SECRET || request.headers.get("x-upload-secret") !== env.UPLOAD_SECRET) {
       return new Response("Forbidden", { status: 403 });
@@ -24,3 +24,5 @@ export default {
     return new Response("Method not allowed", { status: 405 });
   },
 };
+
+export default worker;

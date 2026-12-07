@@ -859,19 +859,16 @@ export default function ManaraTourStudio({ property }: ManaraTourStudioProps) {
       </header>
 
       {/* SIGNATURE EXPERIENCE OVERLAYS */}
-      {!zenMode &&
-        activePanel === "style" &&
-        activeRoom.styleVariants &&
-        activeRoom.styleVariants.length > 0 && (
-          <FurnitureStylePopover
-            variants={activeRoom.styleVariants}
-            activeTilePath={effectiveActiveTilePath}
-            onSelectVariant={handleSelectStyleVariant}
-            onClose={() => setActivePanel(null)}
-            locale={locale}
-            isArabic={isArabic}
-          />
-        )}
+      {!zenMode && activePanel === "style" && (
+        <FurnitureStylePopover
+          variants={activeRoom.styleVariants ?? []}
+          activeTilePath={effectiveActiveTilePath}
+          onSelectVariant={handleSelectStyleVariant}
+          onClose={() => setActivePanel(null)}
+          locale={locale}
+          isArabic={isArabic}
+        />
+      )}
 
       {!zenMode && activePanel === "atmosphere" && (
         <AtmospherePopover
@@ -1169,28 +1166,26 @@ export default function ManaraTourStudio({ property }: ManaraTourStudioProps) {
 
         {/* MANARA Signature Experience Bar */}
         <div className="flex max-w-full shrink-0 items-center gap-1 overflow-x-auto rounded-full border border-travertine/16 bg-espresso/84 p-1.5 shadow-[0_24px_60px_rgba(0,0,0,0.55)] backdrop-blur-2xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-          {/* Furniture Style & Color Design Switcher */}
-          {activeRoom.styleVariants && activeRoom.styleVariants.length > 0 && (
-            <button
-              type="button"
-              onClick={() => togglePanel("style")}
-              title={
-                isArabic
-                  ? "تغيير ألوان وتصميم الأثاث"
-                  : "Switch Furniture & Color Style"
-              }
-              className={`flex h-9 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-xs font-medium transition cursor-pointer sm:h-10 sm:px-3 ${
-                activePanel === "style" || Boolean(activeStyleTileOverride)
-                  ? "border border-bronze/60 bg-bronze/30 text-bronze-light"
-                  : "text-sand/85 hover:bg-travertine/10 hover:text-travertine"
-              } ${guidePulse(activeGuideKey === "style")}`}
-            >
-              <ArchPaletteIcon className="h-4 w-4" />
-              <span className="hidden xl:inline">
-                {isArabic ? "الألوان" : "Style"}
-              </span>
-            </button>
-          )}
+          {/* Furniture Style & Color Design Switcher (always visible on every room) */}
+          <button
+            type="button"
+            onClick={() => togglePanel("style")}
+            title={
+              isArabic
+                ? "تغيير ألوان وتصميم الأثاث"
+                : "Switch Furniture & Color Style"
+            }
+            className={`flex h-9 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-xs font-medium transition cursor-pointer sm:h-10 sm:px-3 ${
+              activePanel === "style" || Boolean(activeStyleTileOverride)
+                ? "border border-bronze/60 bg-bronze/30 text-bronze-light"
+                : "text-sand/85 hover:bg-travertine/10 hover:text-travertine"
+            } ${guidePulse(activeGuideKey === "style")}`}
+          >
+            <ArchPaletteIcon className="h-4 w-4" />
+            <span className="hidden xl:inline">
+              {isArabic ? "الألوان" : "Style"}
+            </span>
+          </button>
 
           {/* Furniture Pieces Details Toggle */}
           <button

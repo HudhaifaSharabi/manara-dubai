@@ -571,57 +571,72 @@ export function FurnitureStylePopover({
           : "Select an interior palette or furniture collection to morph this room in place from the same viewpoint."}
       </p>
 
-      <div className="mt-3 space-y-2">
-        {variants.map((variant) => {
-          const cleanVariantPath = variant.tilePath.replace(/^\/+|\/+$/g, "");
-          const isActive = cleanVariantPath === activeTilePath;
-          return (
-            <button
-              key={variant.id}
-              type="button"
-              onClick={() => onSelectVariant(variant)}
-              className={`group flex w-full items-center gap-3 rounded-2xl border p-2 text-start transition cursor-pointer ${
-                isActive
-                  ? "border-bronze-light bg-bronze/25 text-travertine shadow-[0_12px_28px_rgba(166,124,82,0.28)]"
-                  : "border-travertine/12 bg-travertine/[0.04] text-sand/85 hover:border-bronze/55 hover:bg-travertine/[0.08]"
-              }`}
-            >
-              <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-travertine/20 bg-espresso">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={getThumbUrlForTilePath(variant.tilePath)}
-                  alt={variant.name[locale]}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-              </span>
+      {variants.length === 0 ? (
+        <div className="mt-3 rounded-2xl border border-dashed border-bronze/35 bg-travertine/[0.03] px-4 py-5 text-center">
+          <p className="text-xs font-medium text-travertine">
+            {isArabic
+              ? "لا توجد خيارات أثاث مضافة لهذه الغرفة حالياً"
+              : "No alternate furniture styles for this room yet"}
+          </p>
+          <p className="mt-1.5 text-[11px] leading-relaxed text-sand/65">
+            {isArabic
+              ? "ستظهر تصاميم الأثاث وألوان الديكور البديلة هنا تلقائياً فور إضافتها لهذه الغرفة."
+              : "Alternate decor and color palette options will appear here automatically once added for this space."}
+          </p>
+        </div>
+      ) : (
+        <div className="mt-3 space-y-2">
+          {variants.map((variant) => {
+            const cleanVariantPath = variant.tilePath.replace(/^\/+|\/+$/g, "");
+            const isActive = cleanVariantPath === activeTilePath;
+            return (
+              <button
+                key={variant.id}
+                type="button"
+                onClick={() => onSelectVariant(variant)}
+                className={`group flex w-full items-center gap-3 rounded-2xl border p-2 text-start transition cursor-pointer ${
+                  isActive
+                    ? "border-bronze-light bg-bronze/25 text-travertine shadow-[0_12px_28px_rgba(166,124,82,0.28)]"
+                    : "border-travertine/12 bg-travertine/[0.04] text-sand/85 hover:border-bronze/55 hover:bg-travertine/[0.08]"
+                }`}
+              >
+                <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-travertine/20 bg-espresso">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={getThumbUrlForTilePath(variant.tilePath)}
+                    alt={variant.name[locale]}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                </span>
 
-              <span className="min-w-0 flex-1">
-                <span className="block truncate text-xs font-semibold text-travertine">
-                  {variant.name[locale]}
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-xs font-semibold text-travertine">
+                    {variant.name[locale]}
+                  </span>
+                  <span className="block truncate text-[10px] text-sand/65">
+                    {variant.subtitle[locale]}
+                  </span>
+                  <span className="mt-1.5 flex items-center gap-1.5">
+                    {variant.palette.map((hex, idx) => (
+                      <span
+                        key={`${variant.id}-${hex}-${idx}`}
+                        style={{ backgroundColor: hex }}
+                        className="h-3 w-3 rounded-full border border-travertine/40"
+                      />
+                    ))}
+                  </span>
                 </span>
-                <span className="block truncate text-[10px] text-sand/65">
-                  {variant.subtitle[locale]}
-                </span>
-                <span className="mt-1.5 flex items-center gap-1.5">
-                  {variant.palette.map((hex, idx) => (
-                    <span
-                      key={`${variant.id}-${hex}-${idx}`}
-                      style={{ backgroundColor: hex }}
-                      className="h-3 w-3 rounded-full border border-travertine/40"
-                    />
-                  ))}
-                </span>
-              </span>
 
-              {isActive && (
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-bronze text-travertine">
-                  <ArchCheckIcon className="h-3.5 w-3.5" />
-                </span>
-              )}
-            </button>
-          );
-        })}
-      </div>
+                {isActive && (
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-bronze text-travertine">
+                    <ArchCheckIcon className="h-3.5 w-3.5" />
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      )}
     </div>
   );
 }
